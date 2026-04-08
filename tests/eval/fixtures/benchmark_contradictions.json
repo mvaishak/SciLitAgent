@@ -1,0 +1,46 @@
+{
+  "_comment": "Template fixture for eval row 5. 5 true disagreements + 5 non-disagreements for the contradiction detector smoke test. Replace values with real benchmark claims from ingested papers.",
+  "true_disagreements": [
+    {
+      "claim_a": {
+        "paper_arxiv_id": "PLACEHOLDER_A1",
+        "model_name": "GPT-4",
+        "dataset_name": "MMLU",
+        "metric_name": "accuracy",
+        "metric_value": 86.4,
+        "section": "Results"
+      },
+      "claim_b": {
+        "paper_arxiv_id": "PLACEHOLDER_A2",
+        "model_name": "GPT-4",
+        "dataset_name": "MMLU",
+        "metric_name": "accuracy",
+        "metric_value": 83.7,
+        "section": "Evaluation"
+      },
+      "is_disagreement": true
+    }
+  ],
+  "non_disagreements": [
+    {
+      "claim_a": {
+        "paper_arxiv_id": "PLACEHOLDER_B1",
+        "model_name": "GPT-4",
+        "dataset_name": "MMLU",
+        "metric_name": "accuracy",
+        "metric_value": 86.4,
+        "section": "Results"
+      },
+      "claim_b": {
+        "paper_arxiv_id": "PLACEHOLDER_B2",
+        "model_name": "GPT-3.5",
+        "dataset_name": "MMLU",
+        "metric_name": "accuracy",
+        "metric_value": 70.0,
+        "section": "Baseline"
+      },
+      "is_disagreement": false,
+      "_reason": "Different models — not a contradiction"
+    }
+  ]
+}

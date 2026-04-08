@@ -1,0 +1,19 @@
+{
+  "_comment": "Template fixture for eval row 4. 10 single-paper factual questions with known answers for synthesis attribution testing. These are straightforward lookup questions where the correct answer is unambiguous.",
+  "questions": [
+    {
+      "id": "fq-01",
+      "question": "What evaluation metric does the Attention Is All You Need paper use for machine translation?",
+      "expected_answer_contains": "BLEU",
+      "expected_source_paper": "1706.03762",
+      "expected_attribution_pattern": "Vaswani.*2017"
+    },
+    {
+      "id": "fq-02",
+      "question": "What retrieval model does the original RAG paper use as its retriever component?",
+      "expected_answer_contains": "DPR",
+      "expected_source_paper": "2005.11401",
+      "expected_attribution_pattern": "Lewis.*2020"
+    }
+  ]
+}

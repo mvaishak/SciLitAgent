@@ -1,0 +1,13 @@
+{
+  "_comment": "Template fixture for eval row 3. 10 multi-hop questions where graph traversal should find papers that vector retrieval misses. Build this during M2 after the graph is constructed. Each question includes expected papers that require following citation edges.",
+  "questions": [
+    {
+      "id": "mh-01",
+      "question": "What evaluation approach does the paper cited by the original RAG paper for its retrieval baseline use?",
+      "seed_paper": "2005.11401",
+      "expected_papers_from_graph": ["PLACEHOLDER_ARXIV_ID"],
+      "expected_papers_from_vector": ["2005.11401"],
+      "notes": "Vector retrieval finds the RAG paper; graph traversal should follow the citation edge to the DPR paper"
+    }
+  ]
+}

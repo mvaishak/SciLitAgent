@@ -1,0 +1,30 @@
+{
+  "_comment": "Template fixture for eval row 1. Replace with actual parsed output from 10 verified seed papers.",
+  "arxiv_id": "1706.03762",
+  "title": "Attention Is All You Need",
+  "authors": ["Vaswani", "Shazeer", "Parmar", "Uszkoreit", "Jones", "Gomez", "Kaiser", "Polosukhin"],
+  "source_type": "latex",
+  "chunks": [
+    {
+      "chunk_id": "1706.03762-sec3-p1",
+      "paper_id": "1706.03762",
+      "arxiv_id": "1706.03762",
+      "section_heading": "Model Architecture",
+      "chunk_type": "prose",
+      "content": "The Transformer follows an encoder-decoder structure using stacked self-attention and point-wise, fully connected layers.",
+      "char_offset": 4200,
+      "equation_annotation": null
+    },
+    {
+      "chunk_id": "1706.03762-eq1",
+      "paper_id": "1706.03762",
+      "arxiv_id": "1706.03762",
+      "section_heading": "Scaled Dot-Product Attention",
+      "chunk_type": "equation_block",
+      "content": "\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
+      "char_offset": 5100,
+      "equation_annotation": "Scaled dot-product attention: query-key dot products are divided by the square root of the key dimension, then softmaxed to weight the values."
+    }
+  ],
+  "cite_keys": ["bahdanau2014neural", "luong2015effective", "wu2016google", "gehring2017convolutional"]
+}
