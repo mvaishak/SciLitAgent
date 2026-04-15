@@ -1,7 +1,7 @@
 """LaTeX AST walker for extracting prose, sections, equations, and citations.
 
 M1-T06: prose and section extraction
-M1-T07: equation and citation extraction (to be added)
+M1-T07: equation and citation extraction
 """
 
 import logging
@@ -282,3 +282,257 @@ def extract_sections(tex_path: Path) -> list[Section]:
         tex_path.name,
     )
     return sections
+
+
+# ---------------------------------------------------------------------------
+# M1-T07: Equation and citation extraction
+# ---------------------------------------------------------------------------
+
+# Block equation environments
+_BLOCK_EQUATION_ENVS: frozenset[str] = frozenset({
+    "equation", "equation*", "align", "align*",
+    "eqnarray", "eqnarray*", "gather", "gather*",
+    "multline", "multline*", "flalign", "flalign*",
+})
+
+# Citation macros
+_CITE_MACROS: frozenset[str] = frozenset({
+    "cite", "citep", "citet", "citealt", "citealp",
+    "citeauthor", "citeyear",
+})
+
+
+class EquationChunk(BaseModel):
+    """An equation extracted from a LaTeX document."""
+
+    model_config = ConfigDict(strict=True)
+
+    latex_source: str
+    equation_type: str  # "block" or "inline"
+    section_heading: str
+    surrounding_sentence: str
+
+
+class CitationEntry(BaseModel):
+    """A citation reference extracted from a LaTeX document."""
+
+    model_config = ConfigDict(strict=True)
+
+    cite_key: str
+    surrounding_sentence: str
+    section_heading: str
+
+
+class BibEntry(BaseModel):
+    """A bibliography entry extracted from a LaTeX document."""
+
+    model_config = ConfigDict(strict=True)
+
+    cite_key: str
+    raw_text: str
+
+
+def _get_surrounding_sentence(content: str, pos: int, context_chars: int = 200) -> str:
+    """Extract the sentence surrounding a position in the source text."""
+    start = max(0, pos - context_chars)
+    end = min(len(content), pos + context_chars)
+    fragment = content[start:end]
+    # Clean up LaTeX noise
+    fragment = re.sub(r"%[^\n]*", "", fragment)  # strip comments
+    fragment = re.sub(r"\s+", " ", fragment).strip()
+    return fragment
+
+
+def _current_section_heading(
+    sections: list[Section],
+    pos: int,
+    content: str,
+) -> str:
+    """Determine which section heading covers a given character position."""
+    # Walk through section macros in the content to find which section we're in
+    # Use a simple regex approach since we need character positions
+    heading = "Preamble"
+    for match in re.finditer(
+        r"\\(section|subsection|subsubsection|paragraph)\s*\{([^}]*)\}",
+        content,
+    ):
+        if match.start() > pos:
+            break
+        heading = match.group(2).strip()
+    return heading
+
+
+def _count_surrounding_words(content: str, pos: int, radius: int = 200) -> int:
+    """Count words in the text surrounding a position (excluding LaTeX commands)."""
+    start = max(0, pos - radius)
+    end = min(len(content), pos + radius)
+    fragment = content[start:end]
+    # Strip LaTeX commands and math
+    fragment = re.sub(r"\\[a-zA-Z]+(\{[^}]*\})*", " ", fragment)
+    fragment = re.sub(r"\$[^$]*\$", " ", fragment)
+    words = fragment.split()
+    return len(words)
+
+
+def extract_equations(tex_path: Path) -> list[EquationChunk]:
+    """Extract equations from a LaTeX source file.
+
+    Extracts:
+    - Block equations: \\begin{equation}, \\begin{align}, $$...$$ environments
+    - Inline equations: $...$ — only when surrounded by >= 10 words
+      (avoids capturing lone variable names)
+
+    Args:
+        tex_path: Path to the .tex file to parse.
+
+    Returns:
+        List of EquationChunk objects.
+    """
+    content = tex_path.read_text(encoding="utf-8", errors="ignore")
+    equations: list[EquationChunk] = []
+
+    try:
+        walker = LatexWalker(content, tolerant_parsing=True)
+        nodes, _, _ = walker.get_latex_nodes()
+    except Exception:
+        logger.error("Failed to parse LaTeX AST for equations in %s", tex_path.name)
+        raise
+
+    # Find document body
+    doc_nodes = nodes
+    for node in nodes:
+        if (
+            isinstance(node, LatexEnvironmentNode)
+            and node.environmentname == "document"
+        ):
+            doc_nodes = node.nodelist or []
+            break
+
+    def _walk_for_equations(node_list: list) -> None:  # noqa: ANN401
+        for node in node_list:
+            if isinstance(node, LatexEnvironmentNode):
+                if node.environmentname in _BLOCK_EQUATION_ENVS:
+                    # Block equation environment
+                    latex_src = node.latex_verbatim()
+                    # Extract just the content inside the environment
+                    inner = content[node.pos:node.pos + node.len]
+                    equations.append(EquationChunk(
+                        latex_source=inner.strip(),
+                        equation_type="block",
+                        section_heading=_current_section_heading([], node.pos, content),
+                        surrounding_sentence=_get_surrounding_sentence(content, node.pos),
+                    ))
+                elif node.nodelist:
+                    _walk_for_equations(node.nodelist)
+
+            elif isinstance(node, LatexMathNode):
+                latex_src = node.latex_verbatim()
+                if node.displaytype == "display":
+                    # $$...$$ display math
+                    equations.append(EquationChunk(
+                        latex_source=latex_src.strip(),
+                        equation_type="block",
+                        section_heading=_current_section_heading([], node.pos, content),
+                        surrounding_sentence=_get_surrounding_sentence(content, node.pos),
+                    ))
+                else:
+                    # $...$ inline math — only if >= 10 surrounding words
+                    if _count_surrounding_words(content, node.pos) >= 10:
+                        equations.append(EquationChunk(
+                            latex_source=latex_src.strip(),
+                            equation_type="inline",
+                            section_heading=_current_section_heading([], node.pos, content),
+                            surrounding_sentence=_get_surrounding_sentence(content, node.pos),
+                        ))
+
+            elif isinstance(node, LatexGroupNode):
+                if node.nodelist:
+                    _walk_for_equations(node.nodelist)
+            elif isinstance(node, LatexMacroNode):
+                if node.nodeargd and node.nodeargd.argnlist:
+                    for arg in node.nodeargd.argnlist:
+                        if arg and hasattr(arg, "nodelist") and arg.nodelist:
+                            _walk_for_equations(arg.nodelist)
+
+    _walk_for_equations(doc_nodes)
+
+    logger.info(
+        "Extracted %d equations (%d block, %d inline) from %s",
+        len(equations),
+        sum(1 for e in equations if e.equation_type == "block"),
+        sum(1 for e in equations if e.equation_type == "inline"),
+        tex_path.name,
+    )
+    return equations
+
+
+def extract_citations(tex_path: Path) -> list[CitationEntry]:
+    r"""Extract citation entries from a LaTeX source file.
+
+    Handles \cite{}, \citep{}, \citet{}, and multi-key citations
+    like \cite{vaswani2017, devlin2019}.
+
+    Args:
+        tex_path: Path to the .tex file to parse.
+
+    Returns:
+        List of CitationEntry objects, one per cite key.
+    """
+    content = tex_path.read_text(encoding="utf-8", errors="ignore")
+    citations: list[CitationEntry] = []
+
+    # Use regex to find all citation macros — more reliable than AST for this
+    cite_pattern = re.compile(
+        r"\\(cite[a-z]*)\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}",
+    )
+
+    for match in cite_pattern.finditer(content):
+        macro = match.group(1)
+        if macro not in _CITE_MACROS:
+            continue
+
+        keys_str = match.group(2)
+        keys = [k.strip() for k in keys_str.split(",") if k.strip()]
+
+        surrounding = _get_surrounding_sentence(content, match.start())
+        heading = _current_section_heading([], match.start(), content)
+
+        for key in keys:
+            citations.append(CitationEntry(
+                cite_key=key,
+                surrounding_sentence=surrounding,
+                section_heading=heading,
+            ))
+
+    logger.info("Extracted %d citation entries from %s", len(citations), tex_path.name)
+    return citations
+
+
+def extract_bibliography(tex_path: Path) -> list[BibEntry]:
+    r"""Extract bibliography entries from a LaTeX source file.
+
+    Parses \bibitem entries and extracts cite key + raw text.
+
+    Args:
+        tex_path: Path to the .tex file to parse.
+
+    Returns:
+        List of BibEntry objects.
+    """
+    content = tex_path.read_text(encoding="utf-8", errors="ignore")
+    entries: list[BibEntry] = []
+
+    # Match \bibitem{key} followed by text until next \bibitem or \end{thebibliography}
+    bibitem_pattern = re.compile(
+        r"\\bibitem\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}\s*(.*?)(?=\\bibitem|\\end\{thebibliography\}|\Z)",
+        re.DOTALL,
+    )
+
+    for match in bibitem_pattern.finditer(content):
+        cite_key = match.group(1).strip()
+        raw_text = re.sub(r"\s+", " ", match.group(2)).strip()
+        if cite_key:
+            entries.append(BibEntry(cite_key=cite_key, raw_text=raw_text))
+
+    logger.info("Extracted %d bibliography entries from %s", len(entries), tex_path.name)
+    return entries

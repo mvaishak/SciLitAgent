@@ -1,10 +1,19 @@
-"""Tests for LaTeX AST walker — prose and section extraction (M1-T06)."""
+"""Tests for LaTeX AST walker (M1-T06 prose/sections, M1-T07 equations/citations)."""
 
 from pathlib import Path
 
 import pytest
 
-from src.parsing.latex_parser import Section, extract_sections
+from src.parsing.latex_parser import (
+    BibEntry,
+    CitationEntry,
+    EquationChunk,
+    Section,
+    extract_bibliography,
+    extract_citations,
+    extract_equations,
+    extract_sections,
+)
 
 
 @pytest.fixture()
@@ -234,3 +243,194 @@ class TestExtractSections:
         assert "level" in data
         assert "prose" in data
         assert "raw_latex" in data
+
+
+# ---------------------------------------------------------------------------
+# M1-T07: Equation extraction tests
+# ---------------------------------------------------------------------------
+
+
+@pytest.fixture()
+def tex_with_equations(tmp_path: Path) -> Path:
+    """A document with block and inline equations."""
+    content = r"""\documentclass{article}
+\begin{document}
+
+\section{Model Architecture}
+The transformer model uses self-attention to capture long-range dependencies
+in the input sequence. The attention function computes a weighted sum of values.
+
+\begin{equation}
+\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+\end{equation}
+
+The output is then passed through a feed-forward network with ReLU activation.
+
+\begin{align}
+\text{FFN}(x) &= \max(0, xW_1 + b_1)W_2 + b_2 \\
+h &= \text{LayerNorm}(x + \text{FFN}(x))
+\end{align}
+
+The loss function used for training is the standard cross-entropy loss
+$\mathcal{L} = -\sum_{i} y_i \log(\hat{y}_i)$ applied over the vocabulary.
+
+We define the model dimension as $d$ throughout.
+
+The perplexity is computed as $$\text{PPL} = \exp\left(-\frac{1}{N}\sum_{i=1}^{N}\log p(w_i)\right)$$ for evaluation.
+
+\end{document}
+"""
+    tex_path = tmp_path / "equations.tex"
+    tex_path.write_text(content, encoding="utf-8")
+    return tex_path
+
+
+class TestExtractEquations:
+    def test_extracts_block_equations(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        block_eqs = [e for e in equations if e.equation_type == "block"]
+        assert len(block_eqs) >= 2  # equation env + align env
+
+    def test_extracts_inline_equations_with_context(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        inline_eqs = [e for e in equations if e.equation_type == "inline"]
+        # The cross-entropy loss inline equation has sufficient context
+        assert len(inline_eqs) >= 1
+
+    def test_block_equation_contains_latex(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        block_eqs = [e for e in equations if e.equation_type == "block"]
+        # At least one should contain "Attention" or "softmax"
+        sources = " ".join(e.latex_source for e in block_eqs)
+        assert "softmax" in sources or "Attention" in sources
+
+    def test_equation_has_section_heading(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        for eq in equations:
+            assert len(eq.section_heading) > 0
+
+    def test_equation_has_surrounding_sentence(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        for eq in equations:
+            assert len(eq.surrounding_sentence) > 0
+
+    def test_display_math_is_block(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        block_eqs = [e for e in equations if e.equation_type == "block"]
+        # $$...$$ display math should be classified as block
+        ppl_eqs = [e for e in block_eqs if "PPL" in e.latex_source or "exp" in e.latex_source]
+        assert len(ppl_eqs) >= 1
+
+    def test_equation_is_pydantic_model(self, tex_with_equations: Path) -> None:
+        equations = extract_equations(tex_with_equations)
+        assert len(equations) > 0
+        assert isinstance(equations[0], EquationChunk)
+        data = equations[0].model_dump()
+        assert "latex_source" in data
+        assert "equation_type" in data
+
+
+# ---------------------------------------------------------------------------
+# M1-T07: Citation extraction tests
+# ---------------------------------------------------------------------------
+
+
+@pytest.fixture()
+def tex_with_citations(tmp_path: Path) -> Path:
+    """A document with various citation styles."""
+    content = r"""\documentclass{article}
+\begin{document}
+
+\section{Introduction}
+Retrieval-augmented generation \cite{lewis2020} has shown strong results.
+The approach builds on dense passage retrieval \citep{karpukhin2020}.
+
+\section{Related Work}
+Several methods have been proposed \cite{vaswani2017, devlin2019}
+for improving language model performance. \citet{brown2020} demonstrated
+few-shot learning capabilities. See also \cite[Section 3]{raffel2020}.
+
+\begin{thebibliography}{99}
+\bibitem{lewis2020} Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, 2020.
+\bibitem{karpukhin2020} Karpukhin et al., Dense Passage Retrieval for Open-Domain QA, 2020.
+\bibitem{vaswani2017} Vaswani et al., Attention Is All You Need, 2017.
+\bibitem{devlin2019} Devlin et al., BERT: Pre-training of Deep Bidirectional Transformers, 2019.
+\bibitem{brown2020} Brown et al., Language Models are Few-Shot Learners, 2020.
+\bibitem{raffel2020} Raffel et al., Exploring the Limits of Transfer Learning, 2020.
+\end{thebibliography}
+
+\end{document}
+"""
+    tex_path = tmp_path / "citations.tex"
+    tex_path.write_text(content, encoding="utf-8")
+    return tex_path
+
+
+class TestExtractCitations:
+    def test_extracts_single_cite(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        keys = [c.cite_key for c in citations]
+        assert "lewis2020" in keys
+
+    def test_extracts_multi_key_cite(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        keys = [c.cite_key for c in citations]
+        assert "vaswani2017" in keys
+        assert "devlin2019" in keys
+
+    def test_handles_citep_and_citet(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        keys = [c.cite_key for c in citations]
+        assert "karpukhin2020" in keys  # from \citep
+        assert "brown2020" in keys      # from \citet
+
+    def test_handles_cite_with_optional_arg(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        keys = [c.cite_key for c in citations]
+        assert "raffel2020" in keys  # from \cite[Section 3]{raffel2020}
+
+    def test_citation_has_section_heading(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        for c in citations:
+            assert len(c.section_heading) > 0
+
+    def test_citation_has_surrounding_sentence(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        for c in citations:
+            assert len(c.surrounding_sentence) > 0
+
+    def test_correct_total_count(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        # lewis2020, karpukhin2020, vaswani2017, devlin2019, brown2020, raffel2020
+        assert len(citations) == 6
+
+    def test_citation_is_pydantic_model(self, tex_with_citations: Path) -> None:
+        citations = extract_citations(tex_with_citations)
+        assert len(citations) > 0
+        assert isinstance(citations[0], CitationEntry)
+
+
+class TestExtractBibliography:
+    def test_extracts_bib_entries(self, tex_with_citations: Path) -> None:
+        entries = extract_bibliography(tex_with_citations)
+        assert len(entries) == 6
+
+    def test_bib_entry_keys(self, tex_with_citations: Path) -> None:
+        entries = extract_bibliography(tex_with_citations)
+        keys = [e.cite_key for e in entries]
+        assert "lewis2020" in keys
+        assert "vaswani2017" in keys
+
+    def test_bib_entry_has_raw_text(self, tex_with_citations: Path) -> None:
+        entries = extract_bibliography(tex_with_citations)
+        for entry in entries:
+            assert len(entry.raw_text) > 0
+
+    def test_bib_entry_content(self, tex_with_citations: Path) -> None:
+        entries = extract_bibliography(tex_with_citations)
+        lewis = next(e for e in entries if e.cite_key == "lewis2020")
+        assert "Retrieval-Augmented Generation" in lewis.raw_text
+
+    def test_bib_entry_is_pydantic_model(self, tex_with_citations: Path) -> None:
+        entries = extract_bibliography(tex_with_citations)
+        assert isinstance(entries[0], BibEntry)
