@@ -7,10 +7,8 @@ dist/
 build/
 .venv/
 .claude/
-*.md
 CLAUDE.md
 PLAN.md
 Archive/
-*.env.example
 scientific_literature_intelligence_spec_v1.md
 scientific_literature_intelligence_spec.md
