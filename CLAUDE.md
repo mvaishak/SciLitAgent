@@ -156,20 +156,17 @@ Offline (ingestion pipeline):
 
 ## 6. Current task context
 
-**Current milestone:** M1 — Corpus Seeding and Parsing
-**Current task:** M1-T06 · LaTeX AST walker — prose and section extraction
-**Status:** Not started
-**What is already done:** M1-T01 scaffold. M1-T02 Semantic Scholar client.
-  M1-T03 citation neighbourhood seeder. M1-T04 arXiv source downloader.
-  M1-T05 complete — resolve_root_tex(), 3-heuristic resolution, path
-  traversal safety, 6 tests passing using real tar.gz fixtures.
-**What to NOT touch this session:** All ingestion and existing parsing
-  files (complete). Only src/parsing/latex_parser.py (create it) and
-  tests/parsing/test_latex_parser.py.
-**Exit condition for this session:** pytest tests/parsing/test_latex_parser.py
-  -v passes all tests for section and prose extraction only. Equation
-  and citation extraction are NOT in scope this session (M1-T07).
-  Commit made and CLAUDE.md updated for M1-T07.
+**Current milestone:** All milestones complete (M1-M4)
+**Current task:** None — project build complete
+**Status:** Complete
+**What is done:**
+  M1: Corpus Seeding and Parsing (T01-T10) — all complete
+  M2: Graph and Retrieval (T01-T09) — all complete
+  M3: Synthesis, Contradiction Detection, Evaluation (T01-T08) — all complete
+  M4: Dashboard, Security, README (T01-T03) — all complete
+  170 tests passing across all modules.
+**Next steps:** Run live ingestion pipeline, generate benchmark questions,
+  run A/B evaluation, populate data artifacts.
 
 ---
 
