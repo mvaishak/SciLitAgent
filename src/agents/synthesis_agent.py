@@ -2,22 +2,24 @@
 
 M3-T03: Assembles context, runs synthesis via GPT-4o, returns structured result
 with attributed claims, contradiction flags, and out-of-corpus detection.
+
+Uses shared LLM configuration from src.llm_config for seamless provider switching.
 """
 
 import json
 import logging
-import os
+import re
 from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict
 
 from src.agents.contradiction_detector import Contradiction, detect_contradictions
 from src.chunking.chunker import Chunk
+from src.llm_config import get_async_client, get_model_id
 from src.retrieval.vector_retrieval_agent import PipelineState
 
 logger = logging.getLogger(__name__)
 
-_MODEL = "gpt-4o"
 _MAX_CONTEXT_TOKENS = 8000
 _MANIFEST_PATH = Path("data/seed_manifest.json")
 
@@ -83,7 +85,6 @@ def _check_out_of_corpus(query: str) -> bool:
         return False
 
     # Simple heuristic: check for arXiv ID patterns in query
-    import re
     arxiv_pattern = re.compile(r"\d{4}\.\d{4,5}")
     mentioned_ids = arxiv_pattern.findall(query)
 
@@ -102,8 +103,7 @@ class SynthesisAgent:
         client: "openai.AsyncOpenAI | None" = None,  # type: ignore[name-defined]  # noqa: F821
     ) -> None:
         if client is None:
-            import openai
-            self._client = openai.AsyncOpenAI()
+            self._client = get_async_client()
         else:
             self._client = client
 
@@ -145,8 +145,11 @@ class SynthesisAgent:
         user_prompt = f"Query: {state.query}\n\nContext:\n{context}"
 
         try:
+            model_name = get_model_id("synthesis")
+            logger.info("Running synthesis with model: %s", model_name)
+
             response = await self._client.chat.completions.create(
-                model=_MODEL,
+                model=model_name,
                 messages=[
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt},
@@ -193,7 +196,6 @@ class SynthesisAgent:
         paper_ids = list({sc.chunk.arxiv_id for sc in state.retrieved_chunks})
 
         # Split answer into sentences and attribute each to the most likely paper
-        import re
         sentences = re.split(r"(?<=[.!?])\s+", answer)
 
         for sentence in sentences:

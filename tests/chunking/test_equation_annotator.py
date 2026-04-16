@@ -8,7 +8,7 @@ from unittest.mock import AsyncMock, MagicMock, patch
 import pytest
 
 from src.chunking.chunker import Chunk
-from src.chunking.equation_annotator import annotate_equations, _cache_key, _get_client, _get_model_name
+from src.chunking.equation_annotator import annotate_equations, _cache_key, _get_model_name
 
 
 def _make_equation_chunk(
@@ -158,62 +158,28 @@ class TestAnnotateEquations:
 
 
 class TestModelSelection:
-    """Tests for OpenAI vs local model provider selection."""
+    """Tests for model selection in equation annotation."""
 
-    def test_get_model_name_openai_default(self) -> None:
-        with patch.dict("os.environ", {}, clear=False):
-            # Clear the ANNOTATION_MODEL_PROVIDER if set
-            import os
-            os.environ.pop("ANNOTATION_MODEL_PROVIDER", None)
-            # Reimport to get defaults
-            from src.chunking import equation_annotator
-            # Use the default _OPENAI_MODEL
-            assert equation_annotator._OPENAI_MODEL == "gpt-4o-mini"
-
-    def test_get_model_name_openai_explicit(self) -> None:
-        with patch("src.chunking.equation_annotator._PROVIDER", "openai"):
+    def test_get_model_name_uses_shared_config(self) -> None:
+        """Verify that _get_model_name delegates to shared config."""
+        with patch("src.chunking.equation_annotator.get_model_id") as mock_get_id:
+            mock_get_id.return_value = "test-model"
             name = _get_model_name()
-            assert name == "gpt-4o-mini"
+            assert name == "test-model"
+            mock_get_id.assert_called_once_with("equation_annotation")
 
-    def test_get_model_name_local_custom(self) -> None:
-        with patch("src.chunking.equation_annotator._PROVIDER", "local"):
-            with patch("src.chunking.equation_annotator._LOCAL_MODEL_ID", "qwen/qwen3.5-9b"):
-                name = _get_model_name()
-                assert name == "qwen/qwen3.5-9b"
-
-    def test_client_creation_openai(self) -> None:
-        with patch("src.chunking.equation_annotator._PROVIDER", "openai"):
-            with patch("openai.AsyncOpenAI") as mock_openai_class:
-                client = _get_client()
-                # OpenAI client should be created with default args
-                mock_openai_class.assert_called_once()
-                call_kwargs = mock_openai_class.call_args[1]
-                # Should not have base_url or api_key specified (uses defaults)
-                assert call_kwargs == {}
-
-    def test_client_creation_local(self) -> None:
-        with patch("src.chunking.equation_annotator._PROVIDER", "local"):
-            with patch("src.chunking.equation_annotator._LOCAL_BASE_URL", "http://127.0.0.1:1234/v1"):
-                with patch("openai.AsyncOpenAI") as mock_openai_class:
-                    client = _get_client()
-                    # Local client should be created with base_url
-                    mock_openai_class.assert_called_once()
-                    call_kwargs = mock_openai_class.call_args[1]
-                    assert call_kwargs["base_url"] == "http://127.0.0.1:1234/v1"
-                    assert call_kwargs["api_key"] == "not-needed"
-
-    def test_local_model_annotation(self, tmp_path: Path) -> None:
-        """Test annotation using local model (mocked)."""
+    def test_local_model_annotation_integration(self, tmp_path: Path) -> None:
+        """Test annotation using local model config (mocked)."""
         client = _mock_openai_client("Local model annotation result.")
         chunks = [_make_equation_chunk()]
 
-        with patch("src.chunking.equation_annotator._PROVIDER", "local"):
-            with patch("src.chunking.equation_annotator._LOCAL_MODEL_ID", "qwen/qwen3.5-9b"):
-                with patch("src.chunking.equation_annotator._CACHE_PATH", tmp_path / "cache.json"):
-                    result = asyncio.run(annotate_equations(chunks, client=client))
+        with patch("src.chunking.equation_annotator.get_model_id") as mock_get_id:
+            mock_get_id.return_value = "qwen/qwen3.5-9b"
+            with patch("src.chunking.equation_annotator._CACHE_PATH", tmp_path / "cache.json"):
+                result = asyncio.run(annotate_equations(chunks, client=client))
 
         assert len(result) == 1
         assert result[0].annotation == "Local model annotation result."
-        # Verify the API was called with the local model ID
+        # Verify the API was called with the model from config
         call_args = client.chat.completions.create.call_args
         assert call_args[1]["model"] == "qwen/qwen3.5-9b"

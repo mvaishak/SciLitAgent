@@ -3,26 +3,18 @@
 M1-T09: Adds natural-language annotation to equation chunks so they can
 be meaningfully embedded alongside prose text.
 
-Supports:
-- OpenAI gpt-4o-mini (default)
-- Local OpenAI-compatible endpoint (e.g., LM Studio)
+Uses shared LLM configuration from src.llm_config for seamless provider switching.
 """
 
 import hashlib
 import json
 import logging
-import os
 from pathlib import Path
 
 from src.chunking.chunker import Chunk
+from src.llm_config import get_async_client, get_model_id
 
 logger = logging.getLogger(__name__)
-
-# Configuration: read from environment or use defaults
-_PROVIDER = os.environ.get("ANNOTATION_MODEL_PROVIDER", "openai")  # "openai" or "local"
-_OPENAI_MODEL = "gpt-4o-mini"
-_LOCAL_BASE_URL = os.environ.get("LOCAL_ANNOTATION_BASE_URL", "http://127.0.0.1:1234/v1")
-_LOCAL_MODEL_ID = os.environ.get("LOCAL_ANNOTATION_MODEL_ID", "qwen/qwen3.5-9b")
 
 _CACHE_PATH = Path("data/annotation_cache.json")
 _SYSTEM_PROMPT = (
@@ -37,30 +29,9 @@ def _cache_key(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
-def _get_client() -> "openai.AsyncOpenAI":  # type: ignore[name-defined]  # noqa: F821
-    """Create an OpenAI or local-compatible client based on configuration."""
-    import openai
-
-    if _PROVIDER == "local":
-        logger.info(
-            "Using local annotation model: %s at %s",
-            _LOCAL_MODEL_ID,
-            _LOCAL_BASE_URL,
-        )
-        return openai.AsyncOpenAI(
-            api_key="not-needed",  # LM Studio doesn't check this
-            base_url=_LOCAL_BASE_URL,
-        )
-    else:
-        logger.info("Using OpenAI annotation model: %s", _OPENAI_MODEL)
-        return openai.AsyncOpenAI()
-
-
 def _get_model_name() -> str:
-    """Get the model name/ID for the configured provider."""
-    if _PROVIDER == "local":
-        return _LOCAL_MODEL_ID
-    return _OPENAI_MODEL
+    """Get the model name/ID for equation annotation."""
+    return get_model_id("equation_annotation")
 
 
 def _load_cache() -> dict[str, str]:
@@ -120,9 +91,9 @@ async def annotate_equations(
     Non-equation chunks are returned unchanged.
 
     Model selection is controlled by environment variables:
-    - ANNOTATION_MODEL_PROVIDER: "openai" (default) or "local"
-    - LOCAL_ANNOTATION_BASE_URL: endpoint URL (default: http://127.0.0.1:1234/v1)
-    - LOCAL_ANNOTATION_MODEL_ID: model ID (default: qwen/qwen3.5-9b)
+    - LLM_PROVIDER: "openai" (default) or "local"
+    - LOCAL_LLM_BASE_URL: endpoint URL (default: http://127.0.0.1:1234/v1)
+    - LOCAL_ANNOTATION_MODEL: model ID (default: qwen/qwen3.5-9b)
 
     Args:
         chunks: List of Chunk objects (mixed types).
@@ -135,7 +106,7 @@ async def annotate_equations(
     import asyncio
 
     if client is None:
-        client = _get_client()
+        client = get_async_client()
 
     cache = _load_cache()
     equation_chunks = [c for c in chunks if c.chunk_type.startswith("equation_")]
@@ -143,10 +114,11 @@ async def annotate_equations(
     if not equation_chunks:
         return chunks
 
+    model_name = _get_model_name()
     logger.info(
-        "Annotating %d equation chunks using %s provider",
+        "Annotating %d equation chunks using model: %s",
         len(equation_chunks),
-        _PROVIDER,
+        model_name,
     )
 
     annotated_count = 0

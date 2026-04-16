@@ -1,6 +1,8 @@
 """Entity extraction agent using GPT-4o-mini with Instructor.
 
 M2-T03: Extracts model names, dataset names, metrics, and benchmark claims.
+
+Uses shared LLM configuration from src.llm_config for seamless provider switching.
 """
 
 import hashlib
@@ -11,10 +13,10 @@ from pathlib import Path
 from pydantic import BaseModel, ConfigDict
 
 from src.chunking.chunker import Chunk
+from src.llm_config import get_async_client, get_model_id
 
 logger = logging.getLogger(__name__)
 
-_MODEL = "gpt-4o-mini"
 _CACHE_PATH = Path("data/entity_cache.json")
 
 
@@ -74,15 +76,15 @@ async def extract_entities(
         return EntityExtractionResult.model_validate(cache[key])
 
     if client is None:
-        import openai
-        client = openai.AsyncOpenAI()
+        client = get_async_client()
 
     try:
         import instructor
         patched = instructor.from_openai(client)
+        model_name = get_model_id("entity_extraction")
 
         result = await patched.chat.completions.create(
-            model=_MODEL,
+            model=model_name,
             response_model=EntityExtractionResult,
             messages=[
                 {
