@@ -7,7 +7,7 @@ import logging
 import time
 from pathlib import Path
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import AliasChoices, BaseModel, ConfigDict, Field
 
 logger = logging.getLogger(__name__)
 
@@ -18,10 +18,10 @@ class BenchmarkQuestion(BaseModel):
     model_config = ConfigDict(strict=True)
 
     id: str
-    question: str
-    requires_hops: int
+    query: str = Field(validation_alias=AliasChoices("query", "question"))
     ground_truth_citations: list[str]
     ground_truth_answer_summary: str
+    year: int | None = None
 
 
 class EvalResult(BaseModel):
@@ -118,7 +118,7 @@ def evaluate_answer(
     )
 
     faithfulness = compute_faithfulness(answer, context_texts)
-    answer_relevancy = compute_answer_relevancy(answer, question.question)
+    answer_relevancy = compute_answer_relevancy(answer, question.query)
 
     return EvalResult(
         question_id=question.id,

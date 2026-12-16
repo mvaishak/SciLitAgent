@@ -1,187 +1,126 @@
-# Scientific Literature Intelligence Platform
+# SciLitAgent
 
-A multi-hop reasoning system over scientific papers that handles LaTeX equations, citation graphs, and cross-paper synthesis. It ingests a 200-400 paper corpus from arXiv LaTeX source, builds a citation knowledge graph, and answers questions with grounded, per-claim attribution. The central claim: **citation-graph-augmented retrieval measurably outperforms vector-only RAG** on a 50-question benchmark.
+SciLitAgent explores whether following citations helps retrieve evidence from scientific papers. It searches paper passages by meaning, then expands the results through a citation graph to find related papers that vector search may miss. The repository includes ingestion tools, retrieval code, answer synthesis components, a dashboard, and a saved comparison of vector-only and graph-augmented retrieval.
 
-## Architecture
+A question about how two research methods relate may need evidence spread across several papers. This project uses citation links to find that evidence and keeps paper identifiers attached to the retrieved passages.
 
-```
-User Query
-    │
-    ▼
-┌─────────────────────────────────────────────────┐
-│              LangGraph Orchestrator              │
-│                                                  │
-│  ┌──────────────────┐  ┌──────────────────────┐ │
-│  │ Vector Retrieval  │  │  Graph Traversal     │ │
-│  │ Agent             │  │  Agent               │ │
-│  │                   │  │                      │ │
-│  │ Qdrant (top-20)   │  │ NetworkX BFS         │ │
-│  │ → Cohere rerank   │  │ (max 2 hops)         │ │
-│  │ → top-5           │  │ → merge + dedup      │ │
-│  └──────────────────┘  └──────────────────────┘ │
-│                   │                              │
-│                   ▼                              │
-│  ┌──────────────────────────────────────────┐   │
-│  │         Contradiction Detector           │   │
-│  │  (same model + dataset + metric check)   │   │
-│  └──────────────────────────────────────────┘   │
-│                   │                              │
-│                   ▼                              │
-│  ┌──────────────────────────────────────────┐   │
-│  │           Synthesis Agent (GPT-4o)       │   │
-│  │  Structured output + per-claim citation  │   │
-│  └──────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────┘
-```
+## What is implemented
 
-### Offline Ingestion Pipeline
+The ingestion pipeline downloads arXiv LaTeX sources, parses prose and equations, and writes typed chunks. Equation annotation turns mathematical expressions into text for embedding. Qdrant stores the embeddings, while a NetworkX graph records relationships between papers.
 
-```
-Seed Papers → Semantic Scholar API → Citation Neighbourhood (BFS, 2 hops)
-    → arXiv Source Download (.tar.gz or abstract fallback)
-    → LaTeX AST Parsing (pylatexenc)
-    → Typed Chunking (prose / equation / abstract)
-    → GPT-4o-mini Equation Annotation
-    → Qdrant Vector Indexing
-    → NetworkX Citation Graph Construction
-```
+At query time, vector retrieval finds candidate chunks and Cohere reranks them. Graph-augmented mode follows citation relationships up to two hops and retrieves additional passages with a filter for each related paper. Vector-only mode skips that expansion.
 
-## Corpus Scoping Rationale
+The code also includes structured answer synthesis with claim citations, extraction of numeric benchmark claims, and a detector for disagreements about the same model, dataset, and metric. These components do not all run automatically: the command-line orchestrator and saved evaluation use retrieval without a synthesis callback. Their outputs should not be read as completed answer-quality evaluations. The orchestrator is a sequential Python pipeline; LangGraph is listed as a dependency, but this path does not build a LangGraph state machine.
 
-The corpus targets 200-400 papers rather than thousands because:
+## Saved retrieval comparison
 
-1. **Internal resolution rate**: A smaller, citation-connected corpus achieves higher edge resolution in the knowledge graph. Random sampling would produce sparse, disconnected subgraphs.
-2. **Neighbourhood seeding**: Starting from 6 foundational RAG papers and expanding via citation BFS produces a coherent topical cluster where cross-paper synthesis is meaningful.
-3. **Cost control**: Each paper requires LaTeX parsing, embedding, and optional GPT-4o-mini annotation. 300 papers keeps total ingestion cost under $5.
+The checked-in [benchmark](data/benchmark_questions.json) has 30 questions. The [saved comparison](data/ab_comparison.json) reports:
 
-## Key Architectural Decisions
+| Metric | Vector-only | Graph-augmented |
+| --- | ---: | ---: |
+| Mean citation recall | 0.3944 | 0.8222 |
+| Mean retrieval latency | 2,284.0 ms | 5,388.6 ms |
 
-1. **LaTeX source over PDF**: Parsing LaTeX AST (via `pylatexenc`) yields clean prose, equation boundaries, and citation keys. PDF layout classification was explicitly rejected — papers without LaTeX source fall back to abstract-only.
+Graph expansion recovers more reference papers in this run, with higher latency. It wins on citation recall for 24 questions and ties on six. Citation recall measures the fraction of the question’s reference paper IDs found among retrieved chunks.
 
-2. **Citation neighbourhood seeding**: Rather than random arXiv sampling, we BFS-expand from seed papers through Semantic Scholar references. This produces a connected graph where multi-hop traversal is meaningful.
+This is an exploratory result. `scripts/generate_benchmark.py` generates questions from selected paper clusters with a language model, and those clusters specify their target citations. The questions are not an independently curated, held-out benchmark. Graph mode also retrieves additional chunks without a matched retrieval budget, so this comparison does not isolate graph structure from context size.
 
-3. **Narrow contradiction scope**: The contradiction detector checks only `(model, dataset, metric, value)` tuples across papers. General-purpose contradiction detection was out of scope — we detect only benchmark numeric disagreements.
+The saved `faithfulness` and `token_cost` fields are zero placeholders. `answer_relevancy` is word overlap between the question and retrieved text, not a judgment of a generated answer. The result files do not record a complete environment, model, or vector-store snapshot; the table describes the saved run and is not a guarantee of reproducibility or broader performance.
 
-## Eval Results
+## Install and configure
 
-Run the evaluation to generate results:
+Use Python 3.11 or later and Docker for Qdrant. OpenAI embeddings and Cohere reranking require their respective API keys. Annotation, entity extraction, and synthesis can use OpenAI or a configured local endpoint.
 
 ```bash
-python -m src.evaluation.run_eval --benchmark data/benchmark_questions.json --mode vector_only
-python -m src.evaluation.run_eval --benchmark data/benchmark_questions.json --mode graph_augmented
+git clone https://github.com/mvaishak/SciLitAgent.git
+cd SciLitAgent
+python -m venv .venv
+source .venv/bin/activate
+pip install -e '.[dev]'
+cp .env.example .env
+```
+
+Fill in `OPENAI_API_KEY` and `COHERE_API_KEY` in `.env`. `SEMANTIC_SCHOLAR_API_KEY` is optional for citation discovery. Start the vector store:
+
+```bash
+docker compose up -d qdrant
+```
+
+Qdrant listens on `localhost:6333`. The Compose file also contains an optional local Langfuse setup. It uses development credentials and an unpinned image, so its compatibility depends on the image version installed. Langfuse is not required to inspect the saved results.
+
+For a local OpenAI-compatible model server, set these values in `.env`:
+
+```dotenv
+LLM_PROVIDER=local
+LOCAL_LLM_BASE_URL=http://127.0.0.1:1234/v1
+LOCAL_SYNTHESIS_MODEL=your_loaded_model_id
+LOCAL_ENTITY_EXTRACTION_MODEL=your_loaded_model_id
+LOCAL_ANNOTATION_MODEL=your_loaded_model_id
+```
+
+Local generation does not replace OpenAI embeddings or Cohere reranking. Some utility scripts also construct OpenAI clients directly; inspect their configuration before running them.
+
+## Build a corpus and query it
+
+Run commands from the repository root. Downloading papers, annotating equations, indexing embeddings, and querying can call external services and incur usage charges.
+
+The included `data/seed_manifest.json` preserves the local paper list. To discover a fresh citation neighbourhood instead, run `python -m src.ingestion.seed`; that replaces the manifest. Start with a small ingestion run before processing the full list:
+
+```bash
+python -m src.ingestion.ingest --max-papers 10
+python -m scripts.index_qdrant
+python -m scripts.build_graph
+```
+
+Ingestion writes parsed chunks and a parsing audit; indexing and graph construction are separate steps. `scripts/resolve_citations.py` provides an additional citation-resolution workflow, and the other scripts cover corpus expansion, entity extraction, and benchmark generation. `boot.sh` automates several stages and can start Docker, install dependencies, and fall back to hosted models, so review it before running a full pipeline.
+
+Inspect retrieval with the orchestrator:
+
+```bash
+python -m src.agents.orchestrator \
+  --query 'How does RAG compare to FiD for open-domain QA?' \
+  --mode graph_augmented
+```
+
+Use `--mode vector_only` for the baseline. The command prints retrieval state, seed papers, and graph paths. Synthesis remains unset unless a caller supplies a synthesis callback. `src/agents/query.py` is a placeholder, not the query entry point.
+
+The Streamlit interface is available through `streamlit run src/dashboard/app.py` after setting up the corpus and services.
+
+## Run the retrieval evaluation
+
+The saved benchmark, individual result files, and comparison are included under `data/`. To rerun retrieval after rebuilding the corpus and vector store:
+
+```bash
+python -m src.evaluation.run_eval --mode vector_only
+python -m src.evaluation.run_eval --mode graph_augmented
 python -m src.evaluation.compare
 ```
 
-Results are written to `data/ab_comparison.json`.
+These commands overwrite the corresponding saved result files. To inspect the checked-in comparison without live retrieval, run only the last command. Benchmark generation is a separate step and changes the questions being evaluated.
 
-## Contradiction Detector
+## Tests and repository layout
 
-Evaluated against a 30-item hand-labelled set (`data/contradiction_eval_set.json`):
-
-```bash
-python -m src.evaluation.eval_contradiction
-```
-
-Target: precision >= 0.80, recall >= 0.70.
-
-## Quickstart
-
-### 1. Clone and install
+Run the unit tests without the corpus-dependent evaluation suite or marked live integration tests:
 
 ```bash
-git clone <repo-url>
-cd sci-lit-intelligence
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
+python -m pytest --ignore=tests/eval -m 'not integration'
 ```
 
-### 2. Configure environment
+`tests/eval/` checks a populated corpus and retrieval setup. Some checks need data artifacts or live services beyond the compact files included here.
 
-```bash
-cp .env.example .env
-# Fill in: OPENAI_API_KEY, COHERE_API_KEY
-# Optional: SEMANTIC_SCHOLAR_API_KEY, LANGFUSE keys
-```
+| Path | Contents |
+| --- | --- |
+| `src/ingestion/`, `src/parsing/`, `src/chunking/` | Source download, LaTeX parsing, typed chunks, equation annotation |
+| `src/retrieval/`, `src/graph/` | Vector search, reranking, graph building, citation traversal |
+| `src/agents/` | Orchestration, synthesis, claim extraction, disagreement detection |
+| `src/evaluation/` | Retrieval metrics and comparison commands |
+| `src/dashboard/` | Streamlit interface |
+| `scripts/` | Corpus preparation and indexing utilities |
+| `data/` | Paper manifest, graph, benchmark, extracted claims, and saved evaluation evidence |
+| `docs/TECHNICAL.md` | Additional implementation notes; some describe intended behavior beyond the default retrieval path |
 
-### 3. Start services
+Downloaded sources, parsed full-text chunks, model caches, credentials, and vector-store files stay local. Rebuild them to run retrieval on a new machine. The saved parsing audit describes an earlier ingestion run and need not match the current manifest or every local chunk file.
 
-```bash
-docker compose up -d  # Qdrant on :6333, Langfuse on :3000
-```
+## Current limits
 
-### 4. Run ingestion
-
-```bash
-# Seed the corpus (requires Semantic Scholar API)
-python -m src.ingestion.seed
-
-# Download sources and parse (takes ~30 min for full corpus)
-python -m src.ingestion.ingest --max-papers 10  # start small
-```
-
-### 5. Query
-
-```bash
-python -m src.agents.query --query "How does RAG compare to FiD for open-domain QA?" --mode graph_augmented
-```
-
-### 6. Dashboard
-
-```bash
-streamlit run src/dashboard/app.py
-```
-
-## Project Structure
-
-```
-├── src/
-│   ├── ingestion/          # Semantic Scholar client, seeder, arXiv downloader
-│   ├── parsing/            # LaTeX root resolver, AST walker (sections, equations, citations)
-│   ├── chunking/           # Typed chunker, equation annotator (GPT-4o-mini)
-│   ├── graph/              # Citation graph (NetworkX), graph enrichment, traversal agent
-│   ├── retrieval/          # Qdrant vector store, Cohere reranker, retrieval agent
-│   ├── agents/             # Orchestrator, entity extractor, contradiction detector, synthesis
-│   ├── evaluation/         # Evaluator, A/B runner, contradiction eval, benchmark validator
-│   ├── observability/      # Langfuse tracer
-│   └── dashboard/          # Streamlit app
-├── tests/                  # Mirrors src/ structure; ~100 unit tests
-├── data/                   # Generated artifacts (gitignored except manifests)
-├── docker-compose.yml      # Qdrant + Langfuse
-├── CLAUDE.md               # AI assistant context
-└── PLAN.md                 # Sequenced build plan
-```
-
-## Tech Stack
-
-| Component | Technology |
-|-----------|-----------|
-| Language | Python 3.11+ |
-| LLM Orchestration | LangGraph |
-| Synthesis | GPT-4o |
-| Entity Extraction | GPT-4o-mini + Instructor |
-| Embeddings | text-embedding-3-small |
-| Vector Store | Qdrant |
-| Reranker | Cohere rerank-english-v3.0 |
-| Citation Graph | NetworkX |
-| LaTeX Parsing | pylatexenc |
-| Observability | Langfuse |
-| Dashboard | Streamlit + pyvis |
-| Data Validation | Pydantic v2 |
-| Testing | pytest + pytest-asyncio |
-
-## Limitations and Known Failure Modes
-
-- **LaTeX macro expansion**: Papers with heavy custom macros may produce incomplete prose extraction. The parser uses `tolerant_parsing=True` to avoid crashes.
-- **Abstract-only papers**: Papers without LaTeX source (~10-15%) fall back to abstract-only, which limits retrieval quality for those papers.
-- **Citation resolution**: Internal resolution rate depends on corpus coverage. Citations to papers outside the seed neighbourhood are logged but unresolved.
-- **Equation annotation**: GPT-4o-mini annotations are one-sentence descriptions. Complex multi-line derivations may lose context.
-- **Contradiction scope**: Only detects `(model, dataset, metric)` numeric disagreements. Does not handle qualitative contradictions or methodology disagreements.
-- **Single-user**: No authentication or multi-tenancy. Designed as a local research tool.
-
-## Running Tests
-
-```bash
-pytest -v                           # All unit tests
-pytest -m "not integration" -v      # Skip live API tests
-pytest tests/security/ -v           # Security audit
-```
+Citation coverage depends on what the downloader and resolver can recover. Custom LaTeX macros, missing sources, and unresolved references can leave gaps. Graph expansion can add irrelevant context and increase query latency. The numeric disagreement detector cannot establish general scientific contradictions, and citation-bearing model output still needs source checking. This is a local research prototype without a deployed service or authentication layer.

@@ -1,0 +1,3179 @@
+[
+  {
+    "arxiv_id": "0712.0155",
+    "chunk_id": "0712.0155_prose_12157",
+    "model_name": "minimal theory of three-dimensional gravity",
+    "dataset_name": "BTZ black hole",
+    "metric_name": "Bekenstein-Hawking entropy",
+    "value": 0.0,
+    "unit": "area"
+  },
+  {
+    "arxiv_id": "0712.0155",
+    "chunk_id": "0712.0155_prose_106797",
+    "model_name": "M_{0,1}",
+    "dataset_name": "fundamental domain",
+    "metric_name": "classical action",
+    "value": -4.0,
+    "unit": "pi"
+  },
+  {
+    "arxiv_id": "0712.0155",
+    "chunk_id": "0712.0155_prose_106797",
+    "model_name": "M_{1,0}",
+    "dataset_name": "fundamental domain",
+    "metric_name": "dominance condition",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_85807",
+    "model_name": "CNOT",
+    "dataset_name": "N/A",
+    "metric_name": "universality",
+    "value": 1.0,
+    "unit": "N/A"
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_85807",
+    "model_name": "D",
+    "dataset_name": "N/A",
+    "metric_name": "universality",
+    "value": 1.0,
+    "unit": "N/A"
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_88170",
+    "model_name": "CNOT",
+    "dataset_name": "",
+    "metric_name": "",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_88170",
+    "model_name": "R_0",
+    "dataset_name": "",
+    "metric_name": "",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_90496",
+    "model_name": "R",
+    "dataset_name": "",
+    "metric_name": "",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_115634",
+    "model_name": "f_{K}(A)",
+    "dataset_name": "trefoil diagram K",
+    "metric_name": "normalized polynomial",
+    "value": -4.0,
+    "unit": "A^{-4}"
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_207399",
+    "model_name": "Fibonacci model",
+    "dataset_name": "Fibonacci sequences",
+    "metric_name": "dimension",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_207399",
+    "model_name": "Fibonacci model",
+    "dataset_name": "Fibonacci sequences",
+    "metric_name": "dimension",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1301.6214",
+    "chunk_id": "1301.6214_prose_207399",
+    "model_name": "Fibonacci model",
+    "dataset_name": "Fibonacci sequences",
+    "metric_name": "dimension",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_3049",
+    "model_name": "LSTM",
+    "dataset_name": "Penn Treebank",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_3049",
+    "model_name": "LSTM",
+    "dataset_name": "Hutter Prize Wikipedia",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_3049",
+    "model_name": "hand_pred",
+    "dataset_name": "IAM Online Handwriting Database",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_5878",
+    "model_name": "deep_predictor",
+    "dataset_name": "Deep recurrent neural network prediction architecture",
+    "metric_name": "prediction accuracy",
+    "value": 0.925,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_8987",
+    "model_name": "LSTM",
+    "dataset_name": "LSTM",
+    "metric_name": "gradient",
+    "value": 0.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_15335",
+    "model_name": "5-gram with Keyser-Ney smoothing",
+    "dataset_name": "penn",
+    "metric_name": "perplexity",
+    "value": 141.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_15335",
+    "model_name": "word level feedforward neural network",
+    "dataset_name": "penn",
+    "metric_name": "perplexity",
+    "value": 141.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_15335",
+    "model_name": "PAQ8",
+    "dataset_name": "penn",
+    "metric_name": "perplexity",
+    "value": 131.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_15335",
+    "model_name": "dynamically evaluated word-level RNN",
+    "dataset_name": "penn",
+    "metric_name": "perplexity",
+    "value": 123.2,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_15335",
+    "model_name": "ensemble (multiple RNNs, 5-gram and cache model)",
+    "dataset_name": "penn",
+    "metric_name": "perplexity",
+    "value": 89.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_15335",
+    "model_name": "word-level RNNs",
+    "dataset_name": "penn",
+    "metric_name": "perplexity",
+    "value": 124.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_20057",
+    "model_name": "RNN",
+    "dataset_name": "Penn data",
+    "metric_name": "weights",
+    "value": 21.3,
+    "unit": "M"
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_20057",
+    "model_name": "PAQ-8",
+    "dataset_name": "Hutter Prize data",
+    "metric_name": "BPC",
+    "value": 1.28,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_20057",
+    "model_name": "zip",
+    "dataset_name": "Hutter Prize data",
+    "metric_name": "BPC",
+    "value": 2.0,
+    "unit": "> (greater than)"
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_20057",
+    "model_name": "RNN",
+    "dataset_name": "Wikipedia data (text-only)",
+    "metric_name": "BPC",
+    "value": 1.54,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_20057",
+    "model_name": "RNN + maximum entropy model",
+    "dataset_name": "Wikipedia data (text-only)",
+    "metric_name": "BPC",
+    "value": 1.47,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_32681",
+    "model_name": "three layer network",
+    "dataset_name": "training set",
+    "metric_name": "loss",
+    "value": 15.3,
+    "unit": "nats"
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_32681",
+    "model_name": "adaptive weight noise network",
+    "dataset_name": "training set",
+    "metric_name": "loss",
+    "value": 16.7,
+    "unit": "nats"
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_41803",
+    "model_name": "synthesis network",
+    "dataset_name": "IAM-OnDB",
+    "metric_name": "log-loss",
+    "value": 31.3,
+    "unit": "nats"
+  },
+  {
+    "arxiv_id": "1308.0850",
+    "chunk_id": "1308.0850_prose_41803",
+    "model_name": "synthesis network",
+    "dataset_name": "IAM-OnDB",
+    "metric_name": "sum-squared-error",
+    "value": 44.0,
+    "unit": "%"
+  },
+  {
+    "arxiv_id": "1406.1078",
+    "chunk_id": "1406.1078_prose_15520",
+    "model_name": "phrase-based SMT",
+    "dataset_name": "development set",
+    "metric_name": "BLEU",
+    "value": 30.64,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1406.1078",
+    "chunk_id": "1406.1078_prose_15520",
+    "model_name": "phrase-based SMT",
+    "dataset_name": "test set",
+    "metric_name": "BLEU",
+    "value": 33.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1406.1078",
+    "chunk_id": "1406.1078_prose_18781",
+    "model_name": "CSLM",
+    "dataset_name": "target corpus",
+    "metric_name": "perplexity",
+    "value": 45.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1406.1078",
+    "chunk_id": "1406.1078_prose_26297",
+    "model_name": "RNN EncoderDecoder",
+    "dataset_name": "statistical machine translation",
+    "metric_name": "BLEU",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1409.0473",
+    "chunk_id": "1409.0473_prose_4260",
+    "model_name": "RNN with LSTM",
+    "dataset_name": "English-to-French translation task",
+    "metric_name": "state-of-the-art performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1409.0473",
+    "chunk_id": "1409.0473_prose_15281",
+    "model_name": "RNNsearch",
+    "dataset_name": "parallel corpora",
+    "metric_name": "BLEU score",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1409.0473",
+    "chunk_id": "1409.0473_prose_15281",
+    "model_name": "RNNsearch-30",
+    "dataset_name": "parallel corpora",
+    "metric_name": "BLEU score",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1409.0473",
+    "chunk_id": "1409.0473_prose_15281",
+    "model_name": "RNNencdec-50",
+    "dataset_name": "parallel corpora",
+    "metric_name": "BLEU score",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1409.0473",
+    "chunk_id": "1409.0473_prose_21011",
+    "model_name": "RNNsearch-50",
+    "dataset_name": "",
+    "metric_name": "translation reliability",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1412.3555",
+    "chunk_id": "1412.3555_prose_566",
+    "model_name": "GRU",
+    "dataset_name": "polyphonic music datasets",
+    "metric_name": "convergence in CPU time",
+    "value": 1.0,
+    "unit": "seconds"
+  },
+  {
+    "arxiv_id": "1412.3555",
+    "chunk_id": "1412.3555_prose_566",
+    "model_name": "GRU",
+    "dataset_name": "polyphonic music datasets",
+    "metric_name": "parameter updates",
+    "value": 100.0,
+    "unit": "updates"
+  },
+  {
+    "arxiv_id": "1412.3555",
+    "chunk_id": "1412.3555_prose_566",
+    "model_name": "GRU",
+    "dataset_name": "polyphonic music datasets",
+    "metric_name": "generalization",
+    "value": 0.95,
+    "unit": "accuracy"
+  },
+  {
+    "arxiv_id": "1412.3555",
+    "chunk_id": "1412.3555_prose_14038",
+    "model_name": "GRU-RNN",
+    "dataset_name": "Nottingham",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1412.3555",
+    "chunk_id": "1412.3555_prose_14038",
+    "model_name": "LSTM-RNN",
+    "dataset_name": "Ubisoft A",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1412.3555",
+    "chunk_id": "1412.3555_prose_14038",
+    "model_name": "GRU-RNN",
+    "dataset_name": "Ubisoft B",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1412.7449",
+    "chunk_id": "1412.7449_prose_0",
+    "model_name": "attention-enhanced sequence-to-sequence model",
+    "dataset_name": "syntactic constituency parsing dataset",
+    "metric_name": "accuracy",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1412.7449",
+    "chunk_id": "1412.7449_prose_0",
+    "model_name": "attention-enhanced sequence-to-sequence model",
+    "dataset_name": "syntactic constituency parsing dataset",
+    "metric_name": "data efficiency",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1412.7449",
+    "chunk_id": "1412.7449_prose_0",
+    "model_name": "attention-enhanced sequence-to-sequence model",
+    "dataset_name": "syntactic constituency parsing dataset",
+    "metric_name": "processing speed",
+    "value": 100.0,
+    "unit": "sentences per second"
+  },
+  {
+    "arxiv_id": "1505.07839",
+    "chunk_id": "1505.07839_prose_20131",
+    "model_name": "Ryu-Takayanagi formula",
+    "dataset_name": "geodesic boundaries A, B, C, O",
+    "metric_name": "S(A)",
+    "value": 1.0,
+    "unit": "L"
+  },
+  {
+    "arxiv_id": "1505.07839",
+    "chunk_id": "1505.07839_prose_20131",
+    "model_name": "Ryu-Takayanagi formula",
+    "dataset_name": "geodesic boundaries A, B, C, O",
+    "metric_name": "S(AB)",
+    "value": 2.0,
+    "unit": "L"
+  },
+  {
+    "arxiv_id": "1505.07839",
+    "chunk_id": "1505.07839_prose_20131",
+    "model_name": "Ryu-Takayanagi formula",
+    "dataset_name": "geodesic boundaries A, B, C, O",
+    "metric_name": "S(ABC)",
+    "value": 1.0,
+    "unit": "L"
+  },
+  {
+    "arxiv_id": "1505.07839",
+    "chunk_id": "1505.07839_prose_20131",
+    "model_name": "Ryu-Takayanagi formula",
+    "dataset_name": "geodesic boundaries A, B, C, O",
+    "metric_name": "S(O)",
+    "value": 1.0,
+    "unit": "L"
+  },
+  {
+    "arxiv_id": "1505.07839",
+    "chunk_id": "1505.07839_prose_121403",
+    "model_name": "$\rho_n$",
+    "dataset_name": "Cyclic Inequality",
+    "metric_name": "C_{2k+1}(k+1,k)",
+    "value": -1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1505.07839",
+    "chunk_id": "1505.07839_prose_121403",
+    "model_name": "$\rho_n$",
+    "dataset_name": "Cyclic Inequality",
+    "metric_name": "C_{2l+1}(l+1,l)",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.04025",
+    "chunk_id": "1508.04025_prose_0",
+    "model_name": "ensemble model",
+    "dataset_name": "WMT'15 English to German translation task",
+    "metric_name": "BLEU",
+    "value": 1.0,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_0",
+    "model_name": "Neural Machine Translation (NMT)",
+    "dataset_name": "WMT 15",
+    "metric_name": "Bleu",
+    "value": 1.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_0",
+    "model_name": "Neural Machine Translation (NMT)",
+    "dataset_name": "WMT 15",
+    "metric_name": "Bleu",
+    "value": 1.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_2333",
+    "model_name": "subword models",
+    "dataset_name": "rare words",
+    "metric_name": "accuracy",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_14072",
+    "model_name": "Groundhog",
+    "dataset_name": "WMT 2015",
+    "metric_name": "Bleu",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_14072",
+    "model_name": "Groundhog",
+    "dataset_name": "WMT 2015",
+    "metric_name": "chrF3",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_14072",
+    "model_name": "Groundhog",
+    "dataset_name": "WMT 2015",
+    "metric_name": "unigram F1",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_16379",
+    "model_name": "bigram representation",
+    "dataset_name": "newstest2013",
+    "metric_name": "translation quality",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_18823",
+    "model_name": "WDict",
+    "dataset_name": "English$\to$German",
+    "metric_name": "unigram F$_1$",
+    "value": 36.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_18823",
+    "model_name": "BPE",
+    "dataset_name": "English$\to$German",
+    "metric_name": "unigram F$_1$",
+    "value": 41.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_18823",
+    "model_name": "WDict",
+    "dataset_name": "English$\to$Russian",
+    "metric_name": "unigram F$_1$",
+    "value": 26.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_18823",
+    "model_name": "BPE",
+    "dataset_name": "English$\to$Russian",
+    "metric_name": "unigram F$_1$",
+    "value": 29.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_21097",
+    "model_name": "C2-50k",
+    "dataset_name": "newstest2015",
+    "metric_name": "Bleu",
+    "value": 25.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_21097",
+    "model_name": "BPE-J90k",
+    "dataset_name": "newstest2015",
+    "metric_name": "chrF3",
+    "value": 54.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_21097",
+    "model_name": "luong-pham-manning:2015:EMNLP",
+    "dataset_name": "newstest2015",
+    "metric_name": "Bleu",
+    "value": 25.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_21097",
+    "model_name": "WDict",
+    "dataset_name": "newstest2015",
+    "metric_name": "Bleu",
+    "value": 1.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_21097",
+    "model_name": "BPE-J90k",
+    "dataset_name": "newstest2015",
+    "metric_name": "Bleu",
+    "value": 1.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_21097",
+    "model_name": "BPE-J90k",
+    "dataset_name": "newstest2015",
+    "metric_name": "chrF3",
+    "value": 2.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_23410",
+    "model_name": "C2-3/500k",
+    "dataset_name": "newstest2015",
+    "metric_name": "Unigram F$_1$",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_23410",
+    "model_name": "C2-50k",
+    "dataset_name": "newstest2015",
+    "metric_name": "Unigram F$_1$",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_23410",
+    "model_name": "WDict baseline",
+    "dataset_name": "newstest2015",
+    "metric_name": "Unigram F$_1$",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "WDict",
+    "dataset_name": "English→German",
+    "metric_name": "recall",
+    "value": 26.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "WDict",
+    "dataset_name": "English→German",
+    "metric_name": "precision",
+    "value": 60.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "C2-50k",
+    "dataset_name": "English→German",
+    "metric_name": "precision",
+    "value": 29.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "C2-50k",
+    "dataset_name": "English→German",
+    "metric_name": "recall",
+    "value": 33.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "BPE-60k",
+    "dataset_name": "English→German",
+    "metric_name": "precision",
+    "value": 32.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "BPE-60k",
+    "dataset_name": "English→German",
+    "metric_name": "recall",
+    "value": 26.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "BPE-J90k",
+    "dataset_name": "English→German",
+    "metric_name": "precision",
+    "value": 38.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "BPE-J90k",
+    "dataset_name": "English→German",
+    "metric_name": "recall",
+    "value": 29.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "WDict",
+    "dataset_name": "English→Russian",
+    "metric_name": "precision",
+    "value": 9.2,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "WDict",
+    "dataset_name": "English→Russian",
+    "metric_name": "recall",
+    "value": 5.2,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "BPE-J90k",
+    "dataset_name": "English→Russian",
+    "metric_name": "precision",
+    "value": 21.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_25805",
+    "model_name": "BPE-J90k",
+    "dataset_name": "English→Russian",
+    "metric_name": "recall",
+    "value": 15.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1508.07909",
+    "chunk_id": "1508.07909_prose_28033",
+    "model_name": "BPE-J90k",
+    "dataset_name": "training data",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1511.06114",
+    "chunk_id": "1511.06114_prose_0",
+    "model_name": "sequence to sequence models",
+    "dataset_name": "WMT",
+    "metric_name": "BLEU",
+    "value": 1.5,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1511.06114",
+    "chunk_id": "1511.06114_prose_0",
+    "model_name": "sequence to sequence models",
+    "dataset_name": "constituent parsing",
+    "metric_name": "F1",
+    "value": 93.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_0",
+    "model_name": "Neural GPU",
+    "dataset_name": "long addition",
+    "metric_name": "error rate",
+    "value": 0.0,
+    "unit": "none"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_0",
+    "model_name": "Neural GPU",
+    "dataset_name": "long multiplication",
+    "metric_name": "error rate",
+    "value": 0.0,
+    "unit": "none"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_3864",
+    "model_name": "Neural GPU",
+    "dataset_name": "long binary multiplication",
+    "metric_name": "error rate",
+    "value": 0.0,
+    "unit": "errors"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_3864",
+    "model_name": "Neural GPU",
+    "dataset_name": "long binary multiplication",
+    "metric_name": "input size",
+    "value": 2000.0,
+    "unit": "bits"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_4742",
+    "model_name": "Grid LSTM",
+    "dataset_name": "N/A",
+    "metric_name": "multiplication capability",
+    "value": 15.0,
+    "unit": "digit decimal numbers"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_4742",
+    "model_name": "stack-augmented RNNs",
+    "dataset_name": "N/A",
+    "metric_name": "generalization limit (addition)",
+    "value": 100.0,
+    "unit": "bit numbers"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_4742",
+    "model_name": "stack-augmented RNNs",
+    "dataset_name": "N/A",
+    "metric_name": "generalization failure threshold (addition)",
+    "value": 200.0,
+    "unit": "bit numbers"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_4742",
+    "model_name": "stack-augmented RNNs",
+    "dataset_name": "N/A",
+    "metric_name": "training limit (addition)",
+    "value": 20.0,
+    "unit": "bit long"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_16394",
+    "model_name": "LSTM+A",
+    "dataset_name": "binary multiplication",
+    "metric_name": "generalization length",
+    "value": 25.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_16394",
+    "model_name": "stack-RNNs",
+    "dataset_name": "binary addition",
+    "metric_name": "generalization length",
+    "value": 100.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_17179",
+    "model_name": "Neural GPUs",
+    "dataset_name": "sequences of length up-to 41",
+    "metric_name": "error rate",
+    "value": 0.0,
+    "unit": "none"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_20663",
+    "model_name": "Neural GPU",
+    "dataset_name": "multiplication",
+    "metric_name": "generalization",
+    "value": 2000.0,
+    "unit": "bits"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_23618",
+    "model_name": "Neural GPU",
+    "dataset_name": "binary inputs",
+    "metric_name": "generalization",
+    "value": 2000.0,
+    "unit": "bits"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_23618",
+    "model_name": "Neural GPU",
+    "dataset_name": "decimal inputs",
+    "metric_name": "generalization",
+    "value": 40.0,
+    "unit": "bits"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_23618",
+    "model_name": "Neural GPU",
+    "dataset_name": "decimal inputs",
+    "metric_name": "generalization",
+    "value": 200.0,
+    "unit": "bits"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_23618",
+    "model_name": "Neural GPU",
+    "dataset_name": "binary inputs",
+    "metric_name": "generalization",
+    "value": 2000.0,
+    "unit": "bits"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_26002",
+    "model_name": "Neural GPU",
+    "dataset_name": "random training data examples",
+    "metric_name": "joint forward-backward step time",
+    "value": 0.6,
+    "unit": "s"
+  },
+  {
+    "arxiv_id": "1511.08228",
+    "chunk_id": "1511.08228_prose_26002",
+    "model_name": "Neural GPU",
+    "dataset_name": "random training data examples",
+    "metric_name": "data efficiency",
+    "value": 200.0,
+    "unit": "bit"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_0",
+    "model_name": "Residual Networks",
+    "dataset_name": "ImageNet",
+    "metric_name": "error",
+    "value": 3.57,
+    "unit": "percentage"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_0",
+    "model_name": "Residual Networks",
+    "dataset_name": "COCO",
+    "metric_name": "relative improvement",
+    "value": 28.0,
+    "unit": "percentage"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_3903",
+    "model_name": "ensemble",
+    "dataset_name": "ImageNet test set",
+    "metric_name": "top-5 error",
+    "value": 3.57,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_3903",
+    "model_name": "152-layer residual net",
+    "dataset_name": "ImageNet",
+    "metric_name": "depth ranking",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_6271",
+    "model_name": "residual learning principle",
+    "dataset_name": "ImageNet detection",
+    "metric_name": "1st place",
+    "value": 1.0,
+    "unit": "places"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_6271",
+    "model_name": "residual learning principle",
+    "dataset_name": "ImageNet localization",
+    "metric_name": "1st place",
+    "value": 1.0,
+    "unit": "places"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_6271",
+    "model_name": "residual learning principle",
+    "dataset_name": "COCO detection",
+    "metric_name": "1st place",
+    "value": 1.0,
+    "unit": "places"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_6271",
+    "model_name": "residual learning principle",
+    "dataset_name": "COCO segmentation",
+    "metric_name": "1st place",
+    "value": 1.0,
+    "unit": "places"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_13342",
+    "model_name": "Plain Network",
+    "dataset_name": "ImageNet",
+    "metric_name": "FLOPs",
+    "value": 3600000000.0,
+    "unit": "multiply-adds"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_13342",
+    "model_name": "VGG-19",
+    "dataset_name": "ImageNet",
+    "metric_name": "FLOPs",
+    "value": 19600000000.0,
+    "unit": "multiply-adds"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "34-layer plain net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "validation error",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "18-layer plain net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "validation error",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "34-layer plain net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "training error",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "18-layer plain net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "training error",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "34-layer plain net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "competitive accuracy",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "18-layer residual net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "validation error",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_16207",
+    "model_name": "34-layer residual net",
+    "dataset_name": "ImageNet 2012",
+    "metric_name": "validation error",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_18577",
+    "model_name": "34-layer ResNet",
+    "dataset_name": "ImageNet",
+    "metric_name": "top-1 error",
+    "value": 3.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_18577",
+    "model_name": "34-layer ResNet",
+    "dataset_name": "ImageNet",
+    "metric_name": "training error",
+    "value": 2.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_20925",
+    "model_name": "152-layer ResNet",
+    "dataset_name": "CIFAR-10",
+    "metric_name": "top-5 validation error",
+    "value": 4.49,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_23323",
+    "model_name": "ensemble",
+    "dataset_name": "ILSVRC 2015",
+    "metric_name": "top-5 error",
+    "value": 3.57,
+    "unit": "%"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_26000",
+    "model_name": "ResNet",
+    "dataset_name": "",
+    "metric_name": "error",
+    "value": 90.0,
+    "unit": "error"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_26000",
+    "model_name": "ResNet",
+    "dataset_name": "",
+    "metric_name": "training error",
+    "value": 80.0,
+    "unit": "error"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_26000",
+    "model_name": "ResNet",
+    "dataset_name": "",
+    "metric_name": "test error",
+    "value": 6.43,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_26000",
+    "model_name": "ResNet",
+    "dataset_name": "",
+    "metric_name": "training error",
+    "value": 0.1,
+    "unit": "error"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_26000",
+    "model_name": "ResNet",
+    "dataset_name": "",
+    "metric_name": "test error",
+    "value": 7.93,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_28763",
+    "model_name": "ResNet-101 (with Faster R-CNN)",
+    "dataset_name": "COCO",
+    "metric_name": "mAP@[.5, .95]",
+    "value": 6.0,
+    "unit": "increase"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_28763",
+    "model_name": "ResNet-101 (with Faster R-CNN)",
+    "dataset_name": "COCO",
+    "metric_name": "mAP@[.5, .95]",
+    "value": 28.0,
+    "unit": "relative improvement (%)"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_29626",
+    "model_name": "ResNet-101",
+    "dataset_name": "PASCAL VOC",
+    "metric_name": "mAP",
+    "value": 3.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32072",
+    "model_name": "ResNet-101",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP@[.5, .95]",
+    "value": 6.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32072",
+    "model_name": "VGG-16",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP@[.5, .95]",
+    "value": -28.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32072",
+    "model_name": "ResNet-101",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP@.5",
+    "value": 6.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32072",
+    "model_name": "ResNet-101",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP@[.5, .95]",
+    "value": 6.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32852",
+    "model_name": "Faster R-CNN",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP",
+    "value": 2.0,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32852",
+    "model_name": "Fast R-CNN",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP@.5",
+    "value": 1.0,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_32852",
+    "model_name": "Fast R-CNN",
+    "dataset_name": "MS COCO",
+    "metric_name": "mAP",
+    "value": 2.0,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "Faster R-CNN",
+    "dataset_name": "COCO",
+    "metric_name": "mAP@.5",
+    "value": 55.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "Faster R-CNN",
+    "dataset_name": "COCO",
+    "metric_name": "mAP@[.5, .95]",
+    "value": 34.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "Faster R-CNN",
+    "dataset_name": "COCO",
+    "metric_name": "mAP",
+    "value": 59.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "Faster R-CNN",
+    "dataset_name": "PASCAL VOC 2007",
+    "metric_name": "mAP",
+    "value": 85.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "Faster R-CNN",
+    "dataset_name": "PASCAL VOC 2012",
+    "metric_name": "mAP",
+    "value": 83.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "ResNet-101",
+    "dataset_name": "ImageNet DET",
+    "metric_name": "mAP",
+    "value": 58.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_35288",
+    "model_name": "ResNet-101",
+    "dataset_name": "ImageNet DET",
+    "metric_name": "mAP",
+    "value": 62.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_37338",
+    "model_name": "ResNet-101",
+    "dataset_name": "ImageNet",
+    "metric_name": "center-crop error",
+    "value": 13.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_37338",
+    "model_name": "VGG",
+    "dataset_name": "ImageNet",
+    "metric_name": "center-crop error",
+    "value": 33.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_37338",
+    "model_name": "ResNet-101",
+    "dataset_name": "ImageNet",
+    "metric_name": "center-crop error",
+    "value": 11.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_37338",
+    "model_name": "ResNet-101",
+    "dataset_name": "ImageNet",
+    "metric_name": "top-5 classification error",
+    "value": 4.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_37338",
+    "model_name": "ResNet-101",
+    "dataset_name": "ImageNet",
+    "metric_name": "top-5 localization error",
+    "value": 14.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_39727",
+    "model_name": "R-CNN",
+    "dataset_name": "ILSVRC 14",
+    "metric_name": "top-5 localization error",
+    "value": 10.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_39727",
+    "model_name": "ensemble of networks",
+    "dataset_name": "test set",
+    "metric_name": "top-5 localization error",
+    "value": 9.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1512.03385",
+    "chunk_id": "1512.03385_prose_39727",
+    "model_name": "R-CNN",
+    "dataset_name": "ILSVRC 14",
+    "metric_name": "top-5 localization error",
+    "value": 64.0,
+    "unit": "relative reduction"
+  },
+  {
+    "arxiv_id": "1601.06733",
+    "chunk_id": "1601.06733_prose_3217",
+    "model_name": "Long Short-Term Memory-Network (LSTMN)",
+    "dataset_name": "language modeling",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": "comparable or better to state-of-the-art models"
+  },
+  {
+    "arxiv_id": "1601.06733",
+    "chunk_id": "1601.06733_prose_3217",
+    "model_name": "Long Short-Term Memory-Network (LSTMN)",
+    "dataset_name": "sentiment analysis",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": "comparable or better to state-of-the-art models"
+  },
+  {
+    "arxiv_id": "1601.06733",
+    "chunk_id": "1601.06733_prose_3217",
+    "model_name": "Long Short-Term Memory-Network (LSTMN)",
+    "dataset_name": "natural language inference",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": "comparable or better to state-of-the-art models"
+  },
+  {
+    "arxiv_id": "1601.06733",
+    "chunk_id": "1601.06733_prose_3217",
+    "model_name": "Long Short-Term Memory-Network (LSTMN)",
+    "dataset_name": "vanilla LSTMs",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": "superior"
+  },
+  {
+    "arxiv_id": "1601.06733",
+    "chunk_id": "1601.06733_prose_22194",
+    "model_name": "2-layer LSTMN",
+    "dataset_name": "fine-grained and binary classification tasks",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1601.06733",
+    "chunk_id": "1601.06733_prose_22194",
+    "model_name": "T-CNN",
+    "dataset_name": "fine-grained and binary classification tasks",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_4636",
+    "model_name": "RNNG",
+    "dataset_name": "unspecified",
+    "metric_name": "parsing results",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_4636",
+    "model_name": "RNNG",
+    "dataset_name": "unspecified",
+    "metric_name": "perplexities",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_27856",
+    "model_name": "RNNG",
+    "dataset_name": "English",
+    "metric_name": "parser performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_27856",
+    "model_name": "RNNG",
+    "dataset_name": "Chinese",
+    "metric_name": "parser performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_27856",
+    "model_name": "RNNG",
+    "dataset_name": "single-sentence language models",
+    "metric_name": "language model performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_29810",
+    "model_name": "RNNG",
+    "dataset_name": "PTB 23",
+    "metric_name": "language modeling perplexity",
+    "value": 105.2,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_29810",
+    "model_name": "RNNG",
+    "dataset_name": "CTB 5.1",
+    "metric_name": "language modeling perplexity",
+    "value": 148.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_29810",
+    "model_name": "RNNG",
+    "dataset_name": "PTB 23",
+    "metric_name": "phrase-structure parsing F1",
+    "value": 93.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_29810",
+    "model_name": "RNNG",
+    "dataset_name": "CTB 5.1",
+    "metric_name": "phrase-structure parsing F1",
+    "value": 86.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1602.07776",
+    "chunk_id": "1602.07776_prose_32114",
+    "model_name": "fixed RNNG",
+    "dataset_name": "PTB 23",
+    "metric_name": "language modeling perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1604.00354",
+    "chunk_id": "1604.00354_prose_68787",
+    "model_name": "Ford-Fulkerson algorithm (FF)",
+    "dataset_name": "oriented edge-weighted graph with rational weights",
+    "metric_name": "max flow",
+    "value": 0.0,
+    "unit": "polynomial time"
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_0",
+    "model_name": "single attention model",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 37.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_0",
+    "model_name": "single shallow model",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 31.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_0",
+    "model_name": "single NMT model",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 37.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_0",
+    "model_name": "best conventional model",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 37.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_0",
+    "model_name": "unknown words handling and model ensembling",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 40.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_0",
+    "model_name": "single NMT model",
+    "dataset_name": "WMT'14 English-to-German",
+    "metric_name": "BLEU",
+    "value": 36.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_1362",
+    "model_name": "single model with six layers",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU score",
+    "value": 31.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_1362",
+    "model_name": "conventional method",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU score",
+    "value": 37.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_3745",
+    "model_name": "deep attention model",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 37.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_3745",
+    "model_name": "shallow model (six layers)",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 31.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_3745",
+    "model_name": "single NMT model (no attention)",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 36.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_3745",
+    "model_name": "ensemble model with unknown word processing",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 40.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_3745",
+    "model_name": "model (without unknown words)",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 41.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_3745",
+    "model_name": "SMT model (oracle re-scoring)",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 45.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_7402",
+    "model_name": "LSTM",
+    "dataset_name": "MT task",
+    "metric_name": "best score",
+    "value": 3.0,
+    "unit": "layers"
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_25686",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 33.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_25686",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 37.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_25686",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 36.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_25686",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 1.5,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_25686",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 1.1,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_25686",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 0.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_28143",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 20.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_28143",
+    "model_name": "conventional SMT",
+    "dataset_name": "English-to-German",
+    "metric_name": "BLEU",
+    "value": 20.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30180",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-French",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30180",
+    "model_name": "Deep-ED",
+    "dataset_name": "English-to-French",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30180",
+    "model_name": "Enc-Dec",
+    "dataset_name": "English-to-French",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30180",
+    "model_name": "SMT",
+    "dataset_name": "English-to-French",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30930",
+    "model_name": "Deep-Att",
+    "dataset_name": "subset without unknown words",
+    "metric_name": "BLEU score",
+    "value": 40.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30930",
+    "model_name": "SMT",
+    "dataset_name": "subset without unknown words",
+    "metric_name": "BLEU score",
+    "value": 37.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30930",
+    "model_name": "SMT",
+    "dataset_name": "full test set",
+    "metric_name": "BLEU score",
+    "value": 37.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30930",
+    "model_name": "ensemble model",
+    "dataset_name": "subset of the ensemble model",
+    "metric_name": "BLEU score",
+    "value": 41.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_30930",
+    "model_name": "oracle re-scoring",
+    "dataset_name": "LIUM 1000-best results",
+    "metric_name": "BLEU score",
+    "value": 45.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_31971",
+    "model_name": "Deep-Att",
+    "dataset_name": "English-to-French",
+    "metric_name": "token error rate",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_33046",
+    "model_name": "Deep-Att",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 37.7,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_33046",
+    "model_name": "Deep-Att",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 40.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_33046",
+    "model_name": "Deep-Att",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 41.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_33046",
+    "model_name": "Deep-Att",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 6.2,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1606.04199",
+    "chunk_id": "1606.04199_prose_33046",
+    "model_name": "Deep-Att",
+    "dataset_name": "WMT'14 English-to-French",
+    "metric_name": "BLEU",
+    "value": 2.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_1510",
+    "model_name": "Layer Normalization",
+    "dataset_name": "Various Neural Network Models",
+    "metric_name": "Training Time",
+    "value": 0.0,
+    "unit": "null"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_1510",
+    "model_name": "Layer Normalization",
+    "dataset_name": "Various Neural Network Models",
+    "metric_name": "Generalization Performance",
+    "value": 0.0,
+    "unit": "null"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_21365",
+    "model_name": "order-embeddings model",
+    "dataset_name": "Microsoft COCO",
+    "metric_name": "R@K",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_21365",
+    "model_name": "order-embeddings model with layer normalization",
+    "dataset_name": "Microsoft COCO",
+    "metric_name": "R@K",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_21365",
+    "model_name": "order-embeddings model",
+    "dataset_name": "Microsoft COCO",
+    "metric_name": "state-of-the-art",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_23572",
+    "model_name": "layer normalization",
+    "dataset_name": "CNN corpus",
+    "metric_name": "validation result",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_23572",
+    "model_name": "recurrent batch normalization",
+    "dataset_name": "CNN corpus",
+    "metric_name": "validation result",
+    "value": 0.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_25262",
+    "model_name": "Skip-thoughts",
+    "dataset_name": "BookCorpus",
+    "metric_name": "semantic-relatedness",
+    "value": 1.0,
+    "unit": "M iterations"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_25262",
+    "model_name": "Skip-thoughts",
+    "dataset_name": "BookCorpus",
+    "metric_name": "movie review sentiment",
+    "value": 1.0,
+    "unit": "M iterations"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_25262",
+    "model_name": "Skip-thoughts",
+    "dataset_name": "BookCorpus",
+    "metric_name": "customer product reviews",
+    "value": 1.0,
+    "unit": "M iterations"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_25262",
+    "model_name": "Skip-thoughts",
+    "dataset_name": "BookCorpus",
+    "metric_name": "subjectivity/objectivity classification",
+    "value": 1.0,
+    "unit": "M iterations"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_25262",
+    "model_name": "Skip-thoughts",
+    "dataset_name": "BookCorpus",
+    "metric_name": "opinion polarity",
+    "value": 1.0,
+    "unit": "M iterations"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_27528",
+    "model_name": "DRAW",
+    "dataset_name": "MNIST",
+    "metric_name": "variational log likelihood",
+    "value": 82.09,
+    "unit": "nats"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_27528",
+    "model_name": "baseline model",
+    "dataset_name": "MNIST",
+    "metric_name": "variational log likelihood",
+    "value": 82.36,
+    "unit": "nats"
+  },
+  {
+    "arxiv_id": "1607.06450",
+    "chunk_id": "1607.06450_prose_28806",
+    "model_name": "LSTM",
+    "dataset_name": "IAM Online Handwriting Database",
+    "metric_name": "log likelihood",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_0",
+    "model_name": "neural network language models",
+    "dataset_name": "",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": "null"
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_764",
+    "model_name": "word2vec skip-gram",
+    "dataset_name": "",
+    "metric_name": "embedding quality",
+    "value": 0.9,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_764",
+    "model_name": "recurrent neural network",
+    "dataset_name": "",
+    "metric_name": "embedding quality",
+    "value": 1.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_764",
+    "model_name": "various language models",
+    "dataset_name": "",
+    "metric_name": "perplexity",
+    "value": 0.95,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_3172",
+    "model_name": "neural translation models",
+    "dataset_name": "unknown",
+    "metric_name": "number of parameters",
+    "value": 0.5,
+    "unit": "less than half"
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_11392",
+    "model_name": "word2vec",
+    "dataset_name": "text8",
+    "metric_name": "cosine distance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_11392",
+    "model_name": "NNLM",
+    "dataset_name": "Penn Treebank",
+    "metric_name": "cosine distance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_11392",
+    "model_name": "NNLM",
+    "dataset_name": "text8",
+    "metric_name": "cosine distance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_13342",
+    "model_name": "large NNLM",
+    "dataset_name": "PTB",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_13342",
+    "model_name": "small NNLM",
+    "dataset_name": "PTB",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_13342",
+    "model_name": "modified model",
+    "dataset_name": "PTB",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_13342",
+    "model_name": "recurrent highway network",
+    "dataset_name": "PTB",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_15727",
+    "model_name": "weight tied models",
+    "dataset_name": "ACL WMT 2014",
+    "metric_name": "parameters",
+    "value": 28.0,
+    "unit": "fewer"
+  },
+  {
+    "arxiv_id": "1608.05859",
+    "chunk_id": "1608.05859_prose_15727",
+    "model_name": "three-way weight tied models",
+    "dataset_name": "WMT 2015",
+    "metric_name": "parameters",
+    "value": 52.0,
+    "unit": "fewer"
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_0",
+    "model_name": "Xception",
+    "dataset_name": "ImageNet",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_0",
+    "model_name": "Xception",
+    "dataset_name": "a larger image classification dataset",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_7608",
+    "model_name": "Depthwise Separable Convolutions",
+    "dataset_name": "Large-scale Image Classification",
+    "metric_name": "Performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_7608",
+    "model_name": "Inception V3",
+    "dataset_name": "Large-scale Image Classification",
+    "metric_name": "Performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_16143",
+    "model_name": "Xception",
+    "dataset_name": "JFT",
+    "metric_name": "MAP@100",
+    "value": 4.3,
+    "unit": "relative improvement"
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_17594",
+    "model_name": "Inception V3",
+    "dataset_name": "ImageNet",
+    "metric_name": "Parameter count",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_17594",
+    "model_name": "Xception",
+    "dataset_name": "ImageNet",
+    "metric_name": "Parameter count",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_17594",
+    "model_name": "Xception",
+    "dataset_name": "ImageNet",
+    "metric_name": "Training steps per second",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_17594",
+    "model_name": "Inception V3",
+    "dataset_name": "ImageNet",
+    "metric_name": "Training steps per second",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_18371",
+    "model_name": "Xception",
+    "dataset_name": "ImageNet",
+    "metric_name": "classification performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_18371",
+    "model_name": "VGG",
+    "dataset_name": "JFT",
+    "metric_name": "classification performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_18371",
+    "model_name": "Inception V3",
+    "dataset_name": "JFT",
+    "metric_name": "classification performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_21286",
+    "model_name": "Xception",
+    "dataset_name": "ImageNet",
+    "metric_name": "classification performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.02357",
+    "chunk_id": "1610.02357_prose_21286",
+    "model_name": "Xception",
+    "dataset_name": "JFT",
+    "metric_name": "classification performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_3580",
+    "model_name": "Residual Networks",
+    "dataset_name": "ImageNet",
+    "metric_name": "step-time",
+    "value": 1.2,
+    "unit": "seconds"
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_10567",
+    "model_name": "Neural GPU",
+    "dataset_name": "WMT",
+    "metric_name": "per-word perplexity",
+    "value": 30.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_10567",
+    "model_name": "Neural GPU",
+    "dataset_name": "WMT",
+    "metric_name": "BLEU",
+    "value": 5.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_12508",
+    "model_name": "Markovian Neural GPU",
+    "dataset_name": "",
+    "metric_name": "per-word perplexity",
+    "value": 12.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_14396",
+    "model_name": "CGRU",
+    "dataset_name": "weather prediction",
+    "metric_name": "state-of-the-art",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_14396",
+    "model_name": "CGRU",
+    "dataset_name": "image compression",
+    "metric_name": "state-of-the-art",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_16418",
+    "model_name": "GRU model with attention",
+    "dataset_name": "WMT'14",
+    "metric_name": "parameters",
+    "value": 120.0,
+    "unit": "M"
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_16418",
+    "model_name": "Extended Neural GPU",
+    "dataset_name": "WMT'14",
+    "metric_name": "parameters",
+    "value": 110.0,
+    "unit": "M"
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_18762",
+    "model_name": "active memory model",
+    "dataset_name": "newstest'13",
+    "metric_name": "BLEU",
+    "value": 0.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_18762",
+    "model_name": "active memory model",
+    "dataset_name": "newstest'13",
+    "metric_name": "BLEU",
+    "value": 5.0,
+    "unit": "<"
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_21122",
+    "model_name": "Extended Neural GPU",
+    "dataset_name": "WSJ 23",
+    "metric_name": "F1 score",
+    "value": 85.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_22078",
+    "model_name": "Neural GPU",
+    "dataset_name": "",
+    "metric_name": "log-perplexity",
+    "value": 3.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_22078",
+    "model_name": "Markovian model",
+    "dataset_name": "",
+    "metric_name": "log-perplexity",
+    "value": 2.5,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.08613",
+    "chunk_id": "1610.08613_prose_22078",
+    "model_name": "Extended Neural GPU",
+    "dataset_name": "",
+    "metric_name": "log-perplexity",
+    "value": 1.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_0",
+    "model_name": "ByteNet",
+    "dataset_name": "English-to-German WMT translation task",
+    "metric_name": "state-of-the-art performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_3907",
+    "model_name": "ByteNet",
+    "dataset_name": "Hutter Prize Wikipedia task",
+    "metric_name": "bits/character",
+    "value": 1.31,
+    "unit": "bits/character"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_3907",
+    "model_name": "ByteNet",
+    "dataset_name": "English-to-German WMT benchmark",
+    "metric_name": "BLEU score",
+    "value": 22.85,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_3907",
+    "model_name": "ByteNet",
+    "dataset_name": "English-to-German WMT benchmark",
+    "metric_name": "bits/character",
+    "value": 0.38,
+    "unit": "bits/character"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_3907",
+    "model_name": "ByteNet",
+    "dataset_name": "English-to-German WMT benchmark",
+    "metric_name": "BLEU score",
+    "value": 25.53,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_3907",
+    "model_name": "ByteNet",
+    "dataset_name": "English-to-German WMT benchmark",
+    "metric_name": "bits/character",
+    "value": 0.389,
+    "unit": "bits/character"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "ByteNet",
+    "dataset_name": "",
+    "metric_name": "Time",
+    "value": 1.0,
+    "unit": "linear"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "Recurrent ByteNet",
+    "dataset_name": "",
+    "metric_name": "Time",
+    "value": 1.0,
+    "unit": "linear"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "RNN Enc-Dec",
+    "dataset_name": "",
+    "metric_name": "Time",
+    "value": 1.0,
+    "unit": "linear"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "RCTM 2",
+    "dataset_name": "",
+    "metric_name": "resolution preservation",
+    "value": 1.0,
+    "unit": "quadratic"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "RNN Enc-Dec Att",
+    "dataset_name": "",
+    "metric_name": "resolution preservation",
+    "value": 1.0,
+    "unit": "quadratic"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "Grid LSTM",
+    "dataset_name": "",
+    "metric_name": "resolution preservation",
+    "value": 1.0,
+    "unit": "quadratic"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_15164",
+    "model_name": "Extended Neural GPU",
+    "dataset_name": "",
+    "metric_name": "resolution preservation",
+    "value": 1.0,
+    "unit": "quadratic"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_17719",
+    "model_name": "ByteNet Decoder",
+    "dataset_name": "Hutter Prize version of the Wikipedia dataset",
+    "metric_name": "bits/character",
+    "value": 1.31,
+    "unit": "bits/character"
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_19196",
+    "model_name": "ByteNet",
+    "dataset_name": "NewsTest 2014",
+    "metric_name": "performance",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_19196",
+    "model_name": "ByteNet",
+    "dataset_name": "NewsTest 2015",
+    "metric_name": "best published results",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1610.10099",
+    "chunk_id": "1610.10099_prose_22073",
+    "model_name": "ByteNet",
+    "dataset_name": "character-to-character machine translation",
+    "metric_name": "state-of-the-art results",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_0",
+    "model_name": "Sparsely-Gated Mixture-of-Experts layer (MoE)",
+    "dataset_name": "language modeling",
+    "metric_name": "model capacity",
+    "value": 1000.0,
+    "unit": "x"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_0",
+    "model_name": "Sparsely-Gated Mixture-of-Experts layer (MoE)",
+    "dataset_name": "machine translation",
+    "metric_name": "model capacity",
+    "value": 1000.0,
+    "unit": "x"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_3795",
+    "model_name": "conditional computation",
+    "dataset_name": "public language modeling",
+    "metric_name": "model capacity",
+    "value": 1000.0,
+    "unit": "x"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_4570",
+    "model_name": "Sparsely-Gated Mixture-of-Experts Layer (MoE)",
+    "dataset_name": "language modeling",
+    "metric_name": "best published results",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_4570",
+    "model_name": "Sparsely-Gated Mixture-of-Experts Layer (MoE)",
+    "dataset_name": "machine translation",
+    "metric_name": "best published results",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_17184",
+    "model_name": "MoE with 4096 experts",
+    "dataset_name": "test set",
+    "metric_name": "perplexity",
+    "value": 24.0,
+    "unit": "lower"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_17992",
+    "model_name": "MoE models",
+    "dataset_name": "this dataset",
+    "metric_name": "best published result",
+    "value": 6.0,
+    "unit": "of the computation"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_18601",
+    "model_name": "baseline models",
+    "dataset_name": "",
+    "metric_name": "TFLOPS/GPU",
+    "value": 1.07,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_18601",
+    "model_name": "baseline models",
+    "dataset_name": "",
+    "metric_name": "TFLOPS/GPU",
+    "value": 1.29,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_18601",
+    "model_name": "low-computation MoE models",
+    "dataset_name": "",
+    "metric_name": "TFLOPS/GPU",
+    "value": 0.74,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_18601",
+    "model_name": "low-computation MoE models",
+    "dataset_name": "",
+    "metric_name": "TFLOPS/GPU",
+    "value": 0.9,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_18601",
+    "model_name": "highest-computation MoE model",
+    "dataset_name": "",
+    "metric_name": "TFLOPS/GPU",
+    "value": 1.56,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_20728",
+    "model_name": "unknown",
+    "dataset_name": "100 billion words",
+    "metric_name": "test perplexity",
+    "value": 39.0,
+    "unit": "lower than baseline"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_20728",
+    "model_name": "unknown",
+    "dataset_name": "100 billion words",
+    "metric_name": "computational efficiency",
+    "value": 0.72,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_22398",
+    "model_name": "",
+    "dataset_name": "WMT'14 En→Fr",
+    "metric_name": "BLEU",
+    "value": 40.56,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_22398",
+    "model_name": "",
+    "dataset_name": "WMT'14 En→De",
+    "metric_name": "BLEU",
+    "value": 26.03,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_22398",
+    "model_name": "",
+    "dataset_name": "Google Production",
+    "metric_name": "BLEU",
+    "value": 1.01,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_23638",
+    "model_name": "MoE",
+    "dataset_name": "dev set",
+    "metric_name": "perplexity",
+    "value": 19.0,
+    "unit": "lower"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_23638",
+    "model_name": "MoE",
+    "dataset_name": "language pairs",
+    "metric_name": "BLEU score",
+    "value": 5.84,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_32285",
+    "model_name": "MoE-34M",
+    "dataset_name": "",
+    "metric_name": "test perplexity",
+    "value": 31.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_32285",
+    "model_name": "MoE-143M",
+    "dataset_name": "",
+    "metric_name": "test perplexity",
+    "value": 28.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_32285",
+    "model_name": "MoE-143M",
+    "dataset_name": "",
+    "metric_name": "test perplexity",
+    "value": 18.0,
+    "unit": "%"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_35276",
+    "model_name": "MoE model",
+    "dataset_name": "holdout dataset",
+    "metric_name": "perplexity",
+    "value": 39.0,
+    "unit": "lower"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_35276",
+    "model_name": "baseline model",
+    "dataset_name": "holdout dataset",
+    "metric_name": "perplexity",
+    "value": 39.0,
+    "unit": "higher"
+  },
+  {
+    "arxiv_id": "1701.06538",
+    "chunk_id": "1701.06538_prose_35276",
+    "model_name": "largest model",
+    "dataset_name": "holdout dataset",
+    "metric_name": "computational efficiency",
+    "value": 0.3,
+    "unit": "TFLOPS/GPU"
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_26221",
+    "model_name": "Simple Sigmoid Structured Char",
+    "dataset_name": "Japanese-English translation",
+    "metric_name": "BLEU",
+    "value": 12.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_26221",
+    "model_name": "Simple Sigmoid Structured Char",
+    "dataset_name": "Japanese-English translation",
+    "metric_name": "BLEU",
+    "value": 13.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_26221",
+    "model_name": "Simple Sigmoid Structured Char",
+    "dataset_name": "Japanese-English translation",
+    "metric_name": "BLEU",
+    "value": 14.6,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_26221",
+    "model_name": "Simple Sigmoid Structured Char",
+    "dataset_name": "Japanese-English translation",
+    "metric_name": "BLEU",
+    "value": 14.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_26221",
+    "model_name": "Simple Sigmoid Structured Char",
+    "dataset_name": "Japanese-English translation",
+    "metric_name": "BLEU",
+    "value": 13.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_26221",
+    "model_name": "Simple Sigmoid Structured Char",
+    "dataset_name": "Japanese-English translation",
+    "metric_name": "BLEU",
+    "value": 14.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_31217",
+    "model_name": "Binary CRF",
+    "dataset_name": "bAbI",
+    "metric_name": "correct answer selection (Ans %)",
+    "value": 100.0,
+    "unit": "%"
+  },
+  {
+    "arxiv_id": "1702.00887",
+    "chunk_id": "1702.00887_prose_35773",
+    "model_name": "structured attention",
+    "dataset_name": "neural machine translation",
+    "metric_name": "run-time",
+    "value": 5.0,
+    "unit": "times"
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_9365",
+    "model_name": "embedding",
+    "dataset_name": "unknown",
+    "metric_name": "BLEU",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_9365",
+    "model_name": "embedding",
+    "dataset_name": "unknown",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_17730",
+    "model_name": "Beam Search",
+    "dataset_name": "NMT",
+    "metric_name": "BLEU",
+    "value": 1.0,
+    "unit": "points"
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "LSTM Cells",
+    "dataset_name": "",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "Bidirectional encoders",
+    "dataset_name": "",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "Deep 4-layer decoders",
+    "dataset_name": "",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "Parameterized additive attention",
+    "dataset_name": "",
+    "metric_name": "performance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "beam search",
+    "dataset_name": "",
+    "metric_name": "length penalty",
+    "value": 1.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "beam search",
+    "dataset_name": "",
+    "metric_name": "beam widths",
+    "value": 5.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.03906",
+    "chunk_id": "1703.03906_prose_20771",
+    "model_name": "beam search",
+    "dataset_name": "",
+    "metric_name": "beam widths",
+    "value": 10.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.10722",
+    "chunk_id": "1703.10722_prose_513",
+    "model_name": "BIGLSTM",
+    "dataset_name": "One Billion Word Benchmark",
+    "metric_name": "perplexity",
+    "value": 35.1,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.10722",
+    "chunk_id": "1703.10722_prose_513",
+    "model_name": "G-LSTM",
+    "dataset_name": "One Billion Word Benchmark",
+    "metric_name": "perplexity",
+    "value": 36.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.10722",
+    "chunk_id": "1703.10722_prose_513",
+    "model_name": "F-LSTM",
+    "dataset_name": "One Billion Word Benchmark",
+    "metric_name": "perplexity",
+    "value": 36.3,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.10722",
+    "chunk_id": "1703.10722_prose_4935",
+    "model_name": "BIG G-LSTM G-2",
+    "dataset_name": "",
+    "metric_name": "evaluation perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.10722",
+    "chunk_id": "1703.10722_prose_6626",
+    "model_name": "BIG G-LSTM-G4",
+    "dataset_name": "",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1703.10722",
+    "chunk_id": "1703.10722_prose_6626",
+    "model_name": "BIG G-LSTM-G4-G8",
+    "dataset_name": "",
+    "metric_name": "perplexity",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_1061",
+    "model_name": "abstractive summarization model",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE-1",
+    "value": 41.16,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_15095",
+    "model_name": "abstractive summarization models",
+    "dataset_name": "DUC-2004",
+    "metric_name": "summary length",
+    "value": 75.0,
+    "unit": "characters"
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_18658",
+    "model_name": "ML model",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE-1",
+    "value": 0.46,
+    "unit": "-5mm"
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_18658",
+    "model_name": "ML+RL model",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_18658",
+    "model_name": "RL model",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_18658",
+    "model_name": "mixed-objective model",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_20980",
+    "model_name": "RL",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE-1",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_20980",
+    "model_name": "RL",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "ROUGE-L",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_20980",
+    "model_name": "RL+ML",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "readability",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1705.04304",
+    "chunk_id": "1705.04304_prose_20980",
+    "model_name": "RL+ML",
+    "dataset_name": "CNN/Daily Mail",
+    "metric_name": "relevance",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1706.03762",
+    "chunk_id": "1706.03762_prose_0",
+    "model_name": "Transformer",
+    "dataset_name": "WMT 2014 English-to-German",
+    "metric_name": "BLEU",
+    "value": 28.4,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1706.03762",
+    "chunk_id": "1706.03762_prose_0",
+    "model_name": "Transformer",
+    "dataset_name": "WMT 2014 English-to-French",
+    "metric_name": "BLEU",
+    "value": 41.8,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1706.03762",
+    "chunk_id": "1706.03762_prose_1317",
+    "model_name": "Transformer",
+    "dataset_name": "WMT 2014 English-to-German",
+    "metric_name": "state of the art",
+    "value": 0.0,
+    "unit": null
+  },
+  {
+    "arxiv_id": "1706.03762",
+    "chunk_id": "1706.03762_prose_1317",
+    "model_name": "Transformer",
+    "dataset_name": "WMT 2014 English-to-French",
+    "metric_name": "state of the art",
+    "value": 0.0,
+    "unit": null
+  }
+]

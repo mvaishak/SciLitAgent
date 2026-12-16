@@ -80,7 +80,7 @@ async def extract_entities(
 
     try:
         import instructor
-        patched = instructor.from_openai(client)
+        patched = instructor.from_openai(client, mode=instructor.Mode.JSON_SCHEMA)
         model_name = get_model_id("entity_extraction")
 
         result = await patched.chat.completions.create(

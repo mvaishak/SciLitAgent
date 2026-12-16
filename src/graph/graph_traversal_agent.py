@@ -85,17 +85,17 @@ class GraphTraversalAgent:
                     hop_depth=hop_depth,
                 ))
 
-        # Fetch additional chunks for traversed papers
+        # Fetch additional chunks for traversed papers using per-paper filtered search
         for paper_id in additional_paper_ids:
             try:
-                # Search for chunks from this specific paper
                 results = self._store.search(
                     query=state.query,
                     top_k=3,
                     chunk_type_filter=["prose", "abstract"],
+                    arxiv_id_filter=paper_id,
                 )
                 for sc in results:
-                    if sc.chunk.arxiv_id == paper_id and sc.chunk.chunk_id not in existing_chunk_ids:
+                    if sc.chunk.chunk_id not in existing_chunk_ids:
                         state.retrieved_chunks.append(sc)
                         existing_chunk_ids.add(sc.chunk.chunk_id)
             except Exception as exc:

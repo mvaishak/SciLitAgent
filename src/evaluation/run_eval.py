@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict
 
-from src.evaluation.evaluator import BenchmarkQuestion, EvalResult, evaluate_answer
+from src.evaluation.evaluator import BenchmarkQuestion, EvalResult, compute_citation_recall
 
 logger = logging.getLogger(__name__)
 
@@ -98,6 +98,77 @@ def compare_results(
     )
 
 
+def _build_orchestrator(mode: str) -> "PipelineOrchestrator":  # type: ignore[name-defined]  # noqa: F821
+    """Initialise and return a PipelineOrchestrator for the given mode."""
+    from src.agents.orchestrator import PipelineOrchestrator
+    from src.graph.citation_graph import CitationGraph
+    from src.graph.graph_traversal_agent import GraphTraversalAgent
+    from src.observability.tracer import PipelineTracer
+    from src.retrieval.reranker import Reranker
+    from src.retrieval.vector_store import VectorStore
+
+    graph_path = Path("data/citation_graph.json")
+    citation_graph = CitationGraph.load(graph_path) if graph_path.exists() else CitationGraph()
+
+    store = VectorStore()
+    reranker = Reranker()
+    tracer = PipelineTracer()
+
+    return PipelineOrchestrator(
+        vector_store=store,
+        reranker=reranker,
+        citation_graph=citation_graph,
+        tracer=tracer,
+    )
+
+
+def _run_question(
+    orchestrator: "PipelineOrchestrator",  # type: ignore[name-defined]  # noqa: F821
+    question: BenchmarkQuestion,
+    mode: str,
+) -> EvalResult:
+    """Run one question through the pipeline and return its EvalResult."""
+    t0 = time.time()
+    try:
+        state = orchestrator.run_pipeline(query=question.query, mode=mode)
+        latency_ms = (time.time() - t0) * 1000
+
+        retrieved_ids = list({sc.chunk.arxiv_id for sc in state.retrieved_chunks})
+        citation_recall = compute_citation_recall(retrieved_ids, question.ground_truth_citations)
+
+        # Answer relevancy: keyword overlap between query and retrieved chunk text
+        answer_text = " ".join(sc.chunk.text for sc in state.retrieved_chunks[:5])
+        q_words = set(question.query.lower().split())
+        a_words = set(answer_text.lower().split())
+        stop = {"the", "a", "an", "is", "are", "was", "were", "what", "how", "does",
+                "do", "in", "on", "of", "for", "to", "and", "or"}
+        q_sig = q_words - stop
+        answer_relevancy = len(q_sig & a_words) / len(q_sig) if q_sig else 1.0
+
+        return EvalResult(
+            question_id=question.id,
+            faithfulness=0.0,  # requires synthesis output; skipped without synthesis_fn
+            citation_recall=round(citation_recall, 4),
+            answer_relevancy=round(answer_relevancy, 4),
+            latency_ms=round(latency_ms, 1),
+            token_cost=0.0,
+            mode=mode,
+        )
+
+    except Exception as exc:
+        latency_ms = (time.time() - t0) * 1000
+        logger.error("Pipeline failed for %s: %s", question.id, exc)
+        return EvalResult(
+            question_id=question.id,
+            faithfulness=0.0,
+            citation_recall=0.0,
+            answer_relevancy=0.0,
+            latency_ms=round(latency_ms, 1),
+            token_cost=0.0,
+            mode=mode,
+        )
+
+
 def main() -> None:
     """CLI entry point for running evaluation."""
     parser = argparse.ArgumentParser(description="Run A/B evaluation")
@@ -116,22 +187,21 @@ def main() -> None:
     questions_data = json.loads(benchmark_path.read_text(encoding="utf-8"))
     questions = [BenchmarkQuestion.model_validate(q) for q in questions_data]
 
-    logger.info("Running evaluation for %d questions in %s mode", len(questions), args.mode)
+    logger.info("Initialising pipeline (%s mode)…", args.mode)
+    orchestrator = _build_orchestrator(args.mode)
 
-    # Results would normally come from running the pipeline
-    # For now, this serves as the framework
+    logger.info("Running %d questions in %s mode", len(questions), args.mode)
     results: list[EvalResult] = []
-    for q in questions:
-        result = EvalResult(
-            question_id=q.id,
-            faithfulness=0.0,
-            citation_recall=0.0,
-            answer_relevancy=0.0,
-            latency_ms=0.0,
-            token_cost=0.0,
-            mode=args.mode,
-        )
+    for i, q in enumerate(questions, 1):
+        logger.info("[%d/%d] %s", i, len(questions), q.id)
+        result = _run_question(orchestrator, q, args.mode)
         results.append(result)
+        logger.info(
+            "  citation_recall=%.3f  relevancy=%.3f  latency=%.0fms",
+            result.citation_recall,
+            result.answer_relevancy,
+            result.latency_ms,
+        )
 
     output_path = Path(args.output) if args.output else Path(f"data/eval_results_{args.mode}.json")
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -139,7 +209,15 @@ def main() -> None:
         json.dumps([r.model_dump() for r in results], indent=2),
         encoding="utf-8",
     )
+
+    agg = _aggregate_results(results)
     logger.info("Results written to %s", output_path)
+    logger.info(
+        "Summary — citation_recall=%.3f  relevancy=%.3f  latency=%.0fms",
+        agg.mean_citation_recall,
+        agg.mean_answer_relevancy,
+        agg.mean_latency_ms,
+    )
 
 
 if __name__ == "__main__":

@@ -15,13 +15,18 @@ from src.llm_config import (
 
 class TestLLMConfig:
     def test_default_provider_is_openai(self) -> None:
-        with patch.dict("os.environ", {}, clear=False):
-            # Remove LLM_PROVIDER if set
-            import os
-            os.environ.pop("LLM_PROVIDER", None)
-            # Reimport to check
-            from src import llm_config
+        import importlib
+        import os
+        from src import llm_config
+
+        original = os.environ.pop("LLM_PROVIDER", None)
+        try:
+            importlib.reload(llm_config)
             assert llm_config._PROVIDER == "openai"
+        finally:
+            if original is not None:
+                os.environ["LLM_PROVIDER"] = original
+            importlib.reload(llm_config)
 
     def test_get_provider_openai(self) -> None:
         with patch("src.llm_config._PROVIDER", "openai"):

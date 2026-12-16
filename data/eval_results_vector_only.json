@@ -1,0 +1,272 @@
+[
+  {
+    "question_id": "Q01",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.8889,
+    "latency_ms": 1035.0,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q02",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.8889,
+    "latency_ms": 1963.1,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q03",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.6,
+    "latency_ms": 513.8,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q04",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 2234.2,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q05",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.6,
+    "latency_ms": 618.0,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q06",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.8,
+    "latency_ms": 806.6,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q07",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.8571,
+    "latency_ms": 897.6,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q08",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.5714,
+    "latency_ms": 514.3,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q09",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.5556,
+    "latency_ms": 679.4,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q10",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 752.6,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q11",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.5,
+    "latency_ms": 4491.5,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q12",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.4444,
+    "latency_ms": 3709.6,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q13",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.4167,
+    "latency_ms": 3740.2,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q14",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 4281.4,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q15",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.75,
+    "latency_ms": 4137.5,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q16",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.5,
+    "latency_ms": 3670.1,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q17",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.2857,
+    "latency_ms": 3880.7,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q18",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.75,
+    "latency_ms": 3939.3,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q19",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.5556,
+    "latency_ms": 3657.0,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q20",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.5,
+    "latency_ms": 3586.9,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q21",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.8182,
+    "latency_ms": 3334.2,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q22",
+    "faithfulness": 0.0,
+    "citation_recall": 0.5,
+    "answer_relevancy": 0.7,
+    "latency_ms": 3636.8,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q23",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.2727,
+    "latency_ms": 3759.9,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q24",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.7,
+    "latency_ms": 458.8,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q25",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.8462,
+    "latency_ms": 1590.5,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q26",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.8182,
+    "latency_ms": 1780.8,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q27",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 400.8,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q28",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.5833,
+    "latency_ms": 3748.4,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q29",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.75,
+    "latency_ms": 339.5,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  },
+  {
+    "question_id": "Q30",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.75,
+    "latency_ms": 361.8,
+    "token_cost": 0.0,
+    "mode": "vector_only"
+  }
+]

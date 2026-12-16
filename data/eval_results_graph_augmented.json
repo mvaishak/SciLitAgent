@@ -1,0 +1,272 @@
+[
+  {
+    "question_id": "Q01",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.8889,
+    "latency_ms": 8669.9,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q02",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.8889,
+    "latency_ms": 7182.0,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q03",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6,
+    "latency_ms": 6369.4,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q04",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 6667.7,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q05",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6,
+    "latency_ms": 10873.1,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q06",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.8,
+    "latency_ms": 6456.5,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q07",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.8571,
+    "latency_ms": 6675.7,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q08",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.5714,
+    "latency_ms": 6416.4,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q09",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.5556,
+    "latency_ms": 7958.0,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q10",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 6947.5,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q11",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.75,
+    "latency_ms": 3890.2,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q12",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.5556,
+    "latency_ms": 511.8,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q13",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.5833,
+    "latency_ms": 4139.4,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q14",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 4203.7,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q15",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.75,
+    "latency_ms": 7827.6,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q16",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.5,
+    "latency_ms": 354.1,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q17",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.2857,
+    "latency_ms": 4362.9,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q18",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.625,
+    "latency_ms": 1338.2,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q19",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.5556,
+    "latency_ms": 4455.4,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q20",
+    "faithfulness": 0.0,
+    "citation_recall": 0.0,
+    "answer_relevancy": 0.8,
+    "latency_ms": 1642.1,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q21",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.8182,
+    "latency_ms": 7995.6,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q22",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.7,
+    "latency_ms": 3612.9,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q23",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6364,
+    "latency_ms": 5280.8,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q24",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.7,
+    "latency_ms": 7237.0,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q25",
+    "faithfulness": 0.0,
+    "citation_recall": 0.3333,
+    "answer_relevancy": 0.8462,
+    "latency_ms": 7453.8,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q26",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.8182,
+    "latency_ms": 6622.9,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q27",
+    "faithfulness": 0.0,
+    "citation_recall": 1.0,
+    "answer_relevancy": 0.6667,
+    "latency_ms": 6794.0,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q28",
+    "faithfulness": 0.0,
+    "citation_recall": 0.6667,
+    "answer_relevancy": 0.5833,
+    "latency_ms": 1997.9,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q29",
+    "faithfulness": 0.0,
+    "citation_recall": 0.6667,
+    "answer_relevancy": 0.75,
+    "latency_ms": 3051.1,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  },
+  {
+    "question_id": "Q30",
+    "faithfulness": 0.0,
+    "citation_recall": 0.6667,
+    "answer_relevancy": 0.75,
+    "latency_ms": 4669.2,
+    "token_cost": 0.0,
+    "mode": "graph_augmented"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "total_papers": 63,
+  "latex_source_available": 54,
+  "abstract_only_fallback": 0,
+  "source_availability_rate": 0.8571,
+  "total_chunks": 12566,
+  "chunks_by_type": {
+    "prose": 971,
+    "equation_block": 1067,
+    "equation_inline": 10526,
+    "abstract": 2
+  },
+  "papers_with_parse_errors": [
+    "2211.01339",
+    "hep-th/0011260",
+    "quant-ph/0005115",
+    "hep-th/9802150",
+    "hep-th/9802109",
+    "hep-th/9711200",
+    "hep-th/9306083"
+  ],
+  "mean_chunks_per_paper": 232.7
+}

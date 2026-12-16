@@ -1,0 +1,2916 @@
+{
+  "papers": [
+    {
+      "arxiv_id": "2312.16683",
+      "title": "",
+      "year": null,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1706.03762",
+      "title": "",
+      "year": null,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2005.14165",
+      "title": "",
+      "year": null,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2309.15145",
+      "title": "Holographic entropy inequalities and the topology of entanglement wedge nesting",
+      "year": 2023,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2302.08548",
+      "title": "Connectomes and properties of quantum entanglement",
+      "year": 2023,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2211.01339",
+      "title": "Toy Gravizap for Black Hole Redemption",
+      "year": 2022,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2208.13901",
+      "title": "Entanglement classification from a topological perspective",
+      "year": 2022,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2208.10507",
+      "title": "Covariant bit threads",
+      "year": 2022,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2006.04855",
+      "title": "Averaging over Narain moduli space",
+      "year": 2020,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1911.11977",
+      "title": "Replica wormholes and the black hole interior",
+      "year": 2019,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1911.12333",
+      "title": "Replica wormholes and the entropy of Hawking radiation",
+      "year": 2019,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1908.10996",
+      "title": "The Page curve of Hawking radiation from semiclassical geometry",
+      "year": 2019,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1905.08762",
+      "title": "The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole",
+      "year": 2019,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1905.08255",
+      "title": "Entanglement wedge reconstruction and the information paradox",
+      "year": 2019,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1803.08935",
+      "title": "Classifying quantum entanglement through topological links",
+      "year": 2018,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1801.01131",
+      "title": "Entanglement entropy and the colored Jones polynomial",
+      "year": 2018,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1611.05460",
+      "title": "Multi-boundary entanglement in Chern-Simons theory and link invariants",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1611.01516",
+      "title": "Entanglement from Topology in Chern-Simons Theory",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1604.00354",
+      "title": "Bit Threads and Holographic Entanglement",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1505.07839",
+      "title": "The holographic entropy cone",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1503.06237",
+      "title": "Holographic quantum error-correcting codes: toy models for the bulk/boundary correspondence",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1408.3203",
+      "title": "Quantum extremal surfaces: holographic entanglement entropy beyond the classical regime",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1301.6214",
+      "title": "Knot Logic and Topological Quantum Computing with Majorana Fermions",
+      "year": 2013,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1209.3304",
+      "title": "Constructing holographic spacetimes using entanglement renormalization",
+      "year": 2012,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1107.2940",
+      "title": "Holographic mutual information is monogamous",
+      "year": 2011,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1005.3035",
+      "title": "Building up spacetime with quantum entanglement",
+      "year": 2010,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "0712.0155",
+      "title": "Quantum gravity partition functions in three dimensions",
+      "year": 2007,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "hep-th/0011260",
+      "title": "Topological quantum field theories",
+      "year": 2000,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "quant-ph/0005115",
+      "title": "Three qubits can be entangled in two inequivalent ways",
+      "year": 2000,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "hep-th/9802150",
+      "title": "Anti-de Sitter space and holography",
+      "year": 1998,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "hep-th/9802109",
+      "title": "Gauge Theory Correlators from Non-Critical String Theory",
+      "year": 1998,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "hep-th/9711200",
+      "title": "The Large-N Limit of Superconformal Field Theories and Supergravity",
+      "year": 1997,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "hep-th/9306083",
+      "title": "Information in black hole radiation.",
+      "year": 1993,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1705.04304",
+      "title": "A Deep Reinforced Model for Abstractive Summarization",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1705.03122",
+      "title": "Convolutional Sequence to Sequence Learning",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1703.03906",
+      "title": "Massive Exploration of Neural Machine Translation Architectures",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1703.03130",
+      "title": "A Structured Self-attentive Sentence Embedding",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1703.10722",
+      "title": "Factorization tricks for LSTM networks",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1702.00887",
+      "title": "Structured Attention Networks",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1701.06538",
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "year": 2017,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1610.10099",
+      "title": "Neural Machine Translation in Linear Time",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1610.08613",
+      "title": "Can Active Memory Replace Attention?",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1610.02357",
+      "title": "Xception: Deep Learning with Depthwise Separable Convolutions",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1609.08144",
+      "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1608.05859",
+      "title": "Using the Output Embedding to Improve Language Models",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1607.06450",
+      "title": "Layer Normalization",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1606.04199",
+      "title": "Deep Recurrent Models with Fast-Forward Connections for Neural Machine Translation",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1602.02410",
+      "title": "Exploring the Limits of Language Modeling",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1602.07776",
+      "title": "Recurrent Neural Network Grammars",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1601.06733",
+      "title": "Long Short-Term Memory-Networks for Machine Reading",
+      "year": 2016,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1512.00567",
+      "title": "Rethinking the Inception Architecture for Computer Vision",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1511.08228",
+      "title": "Neural GPUs Learn Algorithms",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1511.06114",
+      "title": "Multi-task Sequence to Sequence Learning",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1508.07909",
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1508.04025",
+      "title": "Effective Approaches to Attention-based Neural Machine Translation",
+      "year": 2015,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1412.7449",
+      "title": "Grammar as a Foreign Language",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1412.6980",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1412.3555",
+      "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1409.3215",
+      "title": "Sequence to Sequence Learning with Neural Networks",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1409.0473",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1406.1078",
+      "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+      "year": 2014,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1308.0850",
+      "title": "Generating Sequences With Recurrent Neural Networks",
+      "year": 2013,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.13468",
+      "title": "From Relevance to Authority: Authority-aware Generative Retrieval in Web Search Engines",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.02773",
+      "title": "Model Editing for New Document Integration in Generative Information Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22436",
+      "title": "AgentSearchBench: A Benchmark for AI Agent Search in the Wild",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22261",
+      "title": "Bridging the Long-Tail Gap: Robust Retrieval-Augmented Relation Completion via Multi-Stage Paraphrase Infusion",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22282",
+      "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20452",
+      "title": "HaS: Accelerating RAG through Homology-Aware Speculative Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20434",
+      "title": "Discrete Preference Learning for Personalized Multimodal Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.21096",
+      "title": "Multilingual and Domain-Agnostic Tip-of-the-Tongue Query Generation for Simulated Evaluation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18584",
+      "title": "MathNet: a Global Multimodal Benchmark for Mathematical Reasoning and Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17738",
+      "title": "Mira-Embeddings-V1: Domain-Adapted Semantic Reranking for Recruitment via LLM-Synthesized Data",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18509",
+      "title": "MASS-RAG: Multi-Agent Synthesis Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18663",
+      "title": "Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17325",
+      "title": "Align Documents to Questions: Question-Oriented Document Rewriting for Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17405",
+      "title": "STRIDE: Strategic Iterative Decision-Making for Retrieval-Augmented Multi-Hop Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17225",
+      "title": "A Multi-Agent Approach for Claim Verification from Tabular Data Documents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.16881",
+      "title": "Incentivizing Parametric Knowledge via Reinforcement Learning with Verifiable Rewards for Cross-Cultural Entity Translation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.16576",
+      "title": "On the Robustness of LLM-Based Dense Retrievers: A Systematic Analysis of Generalizability and Stability",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14951",
+      "title": "RaTA-Tool: Retrieval-based Tool Selection with Multimodal Large Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11229",
+      "title": "RECIPER: A Dual-View Retrieval Pipeline for Procedure-Oriented Materials Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11092",
+      "title": "ARHN: Answer-Centric Relabeling of Hard Negatives with Open-Source LLMs for Dense Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12033",
+      "title": "Benchmarking Deflection and Hallucination in Large Vision-Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10937",
+      "title": "Benchmarking and Enabling Efficient Chinese Medical Retrieval via Asymmetric Encoders",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.08834",
+      "title": "BracketRank: Large Language Model Document Ranking via Reasoning-based Competitive Elimination",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07863",
+      "title": "Task-Adaptive Retrieval over Agentic Multi-Modal Web Histories via Learned Graph Memory",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07343",
+      "title": "Personalized RewardBench: Evaluating Reward Models with Human Aligned Personalization",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07659",
+      "title": "Efficient and Effective Internal Memory Retrieval for LLM-Based Healthcare Prediction",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07419",
+      "title": "ReAlign: Optimizing the Visual Document Retriever with Reasoning-Guided Fine-Grained Alignment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07403",
+      "title": "RefineRAG: Word-Level Poisoning Attacks via Retriever-Guided Text Refinement",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06163",
+      "title": "Data, Not Model: Explaining Bias toward LLM Texts in Neural Retrievers",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.05480",
+      "title": "Can You Trust the Vectors in Your Vector Database? Black-Hole Attack from Embedding Space Defects",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.05764",
+      "title": "Generative Retrieval Overcomes Limitations of Dense Retrieval but Struggles with Identifier Ambiguity",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06097",
+      "title": "Masking or Mitigating? Deconstructing the Impact of Query Rewriting on Retriever Biases in RAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.05821",
+      "title": "CLEAR: Cross-Lingual Enhancement in Alignment via Reverse-training",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03676",
+      "title": "Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03642",
+      "title": "LLM-based Listwise Reranking under the Effect of Positional Bias",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02830",
+      "title": "GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03384",
+      "title": "BridgeRAG: Training-Free Bridge-Conditioned Retrieval for Multi-Hop Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.01624",
+      "title": "OSCAR: Orchestrated Self-verification and Cross-path Refinement",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02431",
+      "title": "SelRoute: Query-Type-Aware Routing for Long-Term Conversational Memory Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.01682",
+      "title": "PRISM: Probability Reallocation with In-Span Masking for Knowledge-Sensitive Alignment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02073",
+      "title": "PLUME: Latent Reasoning Based Universal Multimodal Embedding",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.29519",
+      "title": "On Strengths and Limitations of Single-Vector Embeddings",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.29085",
+      "title": "PAR$^2$-RAG: Planned Active Retrieval and Reasoning for Multi-Hop Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.25164",
+      "title": "PIDP-Attack: Combining Prompt Injection with Database Poisoning Attacks on Retrieval-Augmented Generation Systems",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.23989",
+      "title": "CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.22934",
+      "title": "ProGRank: Probe-Gradient Reranking to Defend Dense-Retriever RAG from Corpus Poisoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.22455",
+      "title": "SkillRouter: Skill Routing for LLM Agents at Scale",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20990",
+      "title": "ECI: Effective Contrastive Information to Evaluate Hard-Negatives",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.21437",
+      "title": "Semantic Shift: the Fundamental Challenge in Text Embedding and Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.19539",
+      "title": "FDARxBench: Benchmarking Regulatory and Clinical Reasoning on FDA Generic Drug Assessment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20441",
+      "title": "A Training-Free Regeneration Paradigm: Contrastive Reflection Memory Guided Self-Verification and Self-Improvement",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20513",
+      "title": "ReBOL: Retrieval via Bayesian Optimization with Batched LLM Relevance Observations and Query Reformulation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18516",
+      "title": "Total Recall QA: A Verifiable Evaluation Suite for Deep Research Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18420",
+      "title": "From Topic to Transition Structure: Unsupervised Concept Discovery at Corpus Scale via Predictive Associative Memory",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.17781",
+      "title": "Facts as First Class Objects: Knowledge Objects for Persistent LLM Memory",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.17205",
+      "title": "OPERA: Online Data Pruning for Efficient Retrieval Model Adaptation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.12986",
+      "title": "Retrieval-Enhanced Real Estate Appraisal",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.11008",
+      "title": "A Systematic Study of Pseudo-Relevance Feedback with LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.09222",
+      "title": "LooComp: Leverage Leave-One-Out Strategy to Encoder-only Transformer for Efficient Query-aware Context Compression",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.07612",
+      "title": "KohakuRAG: A simple RAG framework with hierarchical document indexing",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.07179",
+      "title": "Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.05256",
+      "title": "Wiki-R1: Incentivizing Multimodal Reasoning for Knowledge-based VQA via Data and Sampling Curriculum",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.04743",
+      "title": "DARE: Aligning LLM Agents with the R Statistical Ecosystem via Distribution-Aware Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.03919",
+      "title": "When Safety Becomes a Vulnerability: Exploiting LLM Alignment Homogeneity for Transferable Blocking in RAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.04484",
+      "title": "CLARC: C/C++ Benchmark for Robust Code Search",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.01425",
+      "title": "LaSER: Internalizing Explicit Reasoning into Latent Space for Dense Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.13301",
+      "title": "Not All Queries Need Rewriting: When Prompt-Only LLM Refinement Helps and Hurts Dense Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.01145",
+      "title": "AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.23766",
+      "title": "UniFAR: A Unified Facet-Aware Retrieval Framework for Scientific Documents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.13277",
+      "title": "Learning Retrieval Models with Sparse Autoencoders",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.23665",
+      "title": "Geodesic Semantic Search: Cartographic Navigation of Citation Graphs with Learned Local Riemannian Maps",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.22547",
+      "title": "Towards Dynamic Dense Retrieval with Routing Strategy",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.22680",
+      "title": "Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.20926",
+      "title": "HELP: HyperNode Expansion and Logical Path-Guided Evidence Localization for Accurate and Efficient GraphRAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.20091",
+      "title": "How Retrieved Context Shapes Internal Representations in RAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.20135",
+      "title": "KNIGHT: Knowledge Graph-Driven Multiple-Choice Question Generation with Adaptive Hardness Calibration",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.18107",
+      "title": "SuiteEval: Simplifying Retrieval Benchmarks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.18425",
+      "title": "RVR: Retrieve-Verify-Retrieve for Comprehensive Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.17654",
+      "title": "Mine and Refine: Optimizing Graded Relevance in E-commerce Search Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.17366",
+      "title": "RPDR: A Round-trip Prediction-Based Data Augmentation Framework for Long-Tail Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.16699",
+      "title": "Calibrate-Then-Act: Cost-Aware Exploration in LLM Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.15509",
+      "title": "Fine-Refine: Iterative Fine-grained Refinement for Mitigating Dialogue Hallucination",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.12727",
+      "title": "Training Dense Retrievers with Multiple Positive Passages",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.10833",
+      "title": "Training-Induced Bias Toward LLM-Generated Content in Dense Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.11151",
+      "title": "Diffusion-Pretrained Dense and Contextual Embeddings",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.11322",
+      "title": "Predictive Associative Memory: Retrieval Beyond Similarity Through Temporal Co-occurrence",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22325",
+      "title": "Dynamically Acquiring Text Content to Enable the Classification of Lesser-known Entities for Real-world Tasks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22678",
+      "title": "BERAG: Bayesian Ensemble Retrieval-Augmented Generation for Knowledge-based Visual Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20158",
+      "title": "Stateless Decision Memory for Enterprise AI Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20487",
+      "title": "Knowledge Capsules: Structured Nonparametric Memory Units for LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20300",
+      "title": "FSFM: A Biologically-Inspired Framework for Selective Forgetting of Agent Memory",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20486",
+      "title": "ProMMSearchAgent: A Generalizable Multimodal Search Agent Trained with Process-Oriented Rewards",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20948",
+      "title": "Can Virtual Agents Care? Designing an Empathetic and Personalized LLM-Driven Conversational Agent",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19281",
+      "title": "Beyond Semantic Similarity: A Component-Wise Evaluation Framework for Medical Question Answering Systems with Health Equity Implications",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17677",
+      "title": "Semantic Entanglement in Vector-Based Retrieval: A Formal Framework and Context-Conditioned Disentanglement Pipeline for Agentic RAG Systems",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18206",
+      "title": "A Control Architecture for Training-Free Memory Use",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17555",
+      "title": "CoSearch: Joint Training of Reasoning and Document Ranking via Reinforcement Learning for Agentic Search",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.16915",
+      "title": "KIRA: Knowledge-Intensive Image Retrieval and Reasoning Architecture for Specialized Visual Domains",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.15593",
+      "title": "DALM: A Domain-Algebraic Language Model via Three-Phase Structured Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14967",
+      "title": "UniDoc-RL: Coarse-to-Fine Visual RAG with Hierarchical Actions and Dense Rewards",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14147",
+      "title": "ROSE: Retrieval-Oriented Segmentation Enhancement",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12766",
+      "title": "NaviRAG: Towards Active Knowledge Navigation for Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12610",
+      "title": "Transforming External Knowledge into Triplets for Enhanced Retrieval in RAG of LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12890",
+      "title": "Towards Long-horizon Agentic Multimodal Search",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12967",
+      "title": "Cycle-Consistent Search: Question Reconstructability as a Proxy Reward for Search Agent Training",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10717",
+      "title": "Detecting RAG Extraction Attack via Dual-Path Runtime Integrity Game",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10734",
+      "title": "Self-Correcting RAG: Enhancing Faithfulness via MMKP Context Selection and NLI-Guided MCTS",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10189",
+      "title": "FAITH: Factuality Alignment through Integrating Trustworthiness and Honestness",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09174",
+      "title": "Facet-Level Tracing of Evidence Uncertainty and Hallucination in RAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06666",
+      "title": "A Graph-Enhanced Defense Framework for Explainable Fake News Detection with LLM",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07274",
+      "title": "A Systematic Study of Retrieval Pipeline Design for Retrieval-Augmented Medical Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07027",
+      "title": "Learning to Query History: Nonstationary Classification via Learned Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07590",
+      "title": "DCD: Domain-Oriented Design for Controlled Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07012",
+      "title": "DTCRS: Dynamic Tree Construction for Recursive Summarization",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.05467",
+      "title": "CUE-R: Beyond the Final Answer in Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06022",
+      "title": "BiMind: A Dual-Head Reasoning Model with Attention-Geometry Adapter for Incorrect Information Detection",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06169",
+      "title": "In-Place Test-Time Training",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06279",
+      "title": "Plasma GraphRAG: Physics-Grounded Parameter Selection for Gyrokinetic Simulations",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04457",
+      "title": "Retrieval Augmented Conversational Recommendation with Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04593",
+      "title": "Ruling Out to Rule In: Contrastive Hypothesis Retrieval for Medical Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04565",
+      "title": "PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04969",
+      "title": "MG$^2$-RAG: Multi-Granularity Graph for Multimodal Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02091",
+      "title": "Optimizing RAG Rerankers with LLM Feedback via Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02194",
+      "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.00715",
+      "title": "To Memorize or to Retrieve: Scaling Laws for RAG-Considerate Pretraining",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.00865",
+      "title": "Doctor-RAG: Failure-Aware Repair for Agentic Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.01348",
+      "title": "Procedural Knowledge at Scale Improves Reasoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.00901",
+      "title": "Experience as a Compass: Multi-agent RAG with Evolving Orchestration and Agent Prompts",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19779",
+      "title": "ESGLens: An LLM-Based RAG Framework for Interactive ESG Report Analysis and Score Prediction",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.27855",
+      "title": "What can LLMs tell us about the mechanisms behind polarity illusions in humans? Experiments across model scales and training steps",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.27055",
+      "title": "Text Data Integration",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.27253",
+      "title": "Mitigating Hallucination on Hallucination in RAG via Ensemble Voting",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.26557",
+      "title": "MemBoost: A Memory-Boosted Framework for Cost-Aware LLM Inference",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.25737",
+      "title": "Training the Knowledge Base through Evidence Distillation and Write-Back Enrichment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.24328",
+      "title": "Towards Semantic-based Agent Communication Networks: Vision, Technologies, and Challenges",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.23049",
+      "title": "PCR: A Prefetch-Enhanced Cache Reuse System for Low-Latency RAG Serving",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14166",
+      "title": "Hierarchical Retrieval Augmented Generation for Adversarial Technique Annotation in Cyber Threat Intelligence Text",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.21719",
+      "title": "Probing How Scalable Table Data Enhances General Long-Context Reasoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03270",
+      "title": "Knowledge Packs: Zero-Token Knowledge Delivery via KV Cache Injection",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20785",
+      "title": "ME-IQA: Memory-Enhanced Image Quality Assessment via Re-Ranking",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20162",
+      "title": "Evaluating Evidence Grounding Under User Pressure in Instruction-Tuned Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18911",
+      "title": "Progressive Training for Explainable Citation-Grounded Dialogue: Reducing Hallucination to Zero in English-Hindi LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20313",
+      "title": "Semantic Tool Discovery for Large Language Models: A Vector-Based Approach to MCP Tool Selection",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18272",
+      "title": "Retrieval-Augmented LLM Agents: Learning to Learn from Experience",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20286",
+      "title": "Rethinking Retrieval-Augmentation as Synthesis: A Query-Aware Context Merging Approach",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.16215",
+      "title": "CoMAI: A Collaborative Multi-Agent Framework for Robust and Equitable Interview Evaluation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.17208",
+      "title": "SYMDIREC: A Neuro-Symbolic Divide-Retrieve-Conquer Framework for Enhanced RTL Synthesis and Summarization",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.14864",
+      "title": "Shopping Companion: A Memory-Augmented LLM Agent for Real-World E-Commerce Tasks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.16350",
+      "title": "LiteSemRAG: Lightweight LLM-Free Semantic-Aware Graph Retrieval for Robust RAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.14006",
+      "title": "Beyond Explicit Edges: Robust Reasoning over Noisy and Sparse Knowledge Graphs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19820",
+      "title": "KnowPilot: Your Knowledge-Driven Copilot for Domain Tasks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.12741",
+      "title": "What You Prompt is What You Get: Increasing Transparency of Prompting Using Prompt Cards",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.11513",
+      "title": "Can Small Language Models Use What They Retrieve? An Empirical Study of Retrieval Utilization Across Model Scale",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.10891",
+      "title": "A Hybrid Knowledge-Grounded Framework for Safety and Traceability in Prescription Verification",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.10700",
+      "title": "Structured Linked Data as a Memory Layer for Agent-Orchestrated Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.09203",
+      "title": "Evaluate-as-Action: Self-Evaluated Process Rewards for Retrieval-Augmented Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.09341",
+      "title": "TaSR-RAG: Taxonomy-guided Structured Reasoning for Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.09641",
+      "title": "PRECEPT: Planning Resilience via Experience, Context Engineering&Probing Trajectories A Unified Framework for Test-Time Adaptation with Compositional Rule Learning and Pareto-Guided Prompt Evolution",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22452",
+      "title": "Superminds Test: Actively Evaluating Collective Intelligence of Agent Society via Probing Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.21590",
+      "title": "AgenticQwen: Training Small Agentic Language Models with Dual Data Flywheels for Industrial-Scale Tool Use",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20398",
+      "title": "WebGen-R1: Incentivizing Large Language Models to Generate Functional and Aesthetic Websites with Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20244",
+      "title": "Hybrid Policy Distillation for LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18176",
+      "title": "QuantumQA: Enhancing Scientific Reasoning via Physics-Consistent Dataset and Verification-Aware Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18354",
+      "title": "PRISMA: Preference-Reinforced Self-Training Approach for Interpretable Emotionally Intelligent Negotiation Dialogues",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17803",
+      "title": "Adversarial Arena: Crowdsourcing Data Generation through Interactive Competition",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17366",
+      "title": "ArgBench: Benchmarking LLMs on Computational Argumentation Tasks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17206",
+      "title": "SciDraw-6K: A Multilingual Scientific Illustration Dataset Generated by Google Gemini",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17289",
+      "title": "REALM: Reliable Expertise-Aware Language Model Fine-Tuning from Noisy Annotations",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17535",
+      "title": "OPSDL: On-Policy Self-Distillation for Long-Context Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17243",
+      "title": "RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17312",
+      "title": "A Survey of Reinforcement Learning for Large Language Models under Data Scarcity: Challenges and Solutions",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.16845",
+      "title": "DART: Mitigating Harm Drift in Difference-Aware LLMs via Distill-Audit-Repair Training",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.15385",
+      "title": "Prompt-Driven Code Summarization: A Systematic Literature Review",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.13538",
+      "title": "Synthesizing Instruction-Tuning Datasets with Contrastive Decoding",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14010",
+      "title": "Parameter Importance is Not Static: Evolving Parameter Isolation for Supervised Fine-Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.13694",
+      "title": "Weight Patching: Toward Source-Level Mechanistic Localization in LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12479",
+      "title": "Meet Dynamic Individual Preferences: Resolving Conflicting Human Value with Paired Fine-Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12335",
+      "title": "All in One: A Unified Synthetic Data Pipeline for Multimodal Video Understanding",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12633",
+      "title": "Multilingual Multi-Label Emotion Classification at Scale with Synthetic Data",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12770",
+      "title": "Teaching LLMs Human-Like Editing of Inappropriate Argumentation via Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12306",
+      "title": "GCA Framework: A GCC Countries-Grounded Dataset and Agentic Pipeline for Climate Decision Support",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11661",
+      "title": "Towards Autonomous Mechanistic Reasoning in Virtual Cells",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11188",
+      "title": "MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11805",
+      "title": "Solving Physics Olympiad via Reinforcement Learning on Physics Simulators",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11290",
+      "title": "Polyglot Teachers: Evaluating Language Models for Multilingual Synthetic Data Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10448",
+      "title": "Instruction Data Selection via Answer Divergence",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10200",
+      "title": "Edu-MMBias: A Three-Tier Multimodal Benchmark for Auditing Social Bias in Vision-Language Models under Educational Contexts",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10079",
+      "title": "Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09034",
+      "title": "The nextAI Solution to the NeurIPS 2023 LLM Efficiency Challenge",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09212",
+      "title": "SPASM: Stable Persona-driven Agent Simulation for Multi-turn Dialogue Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09285",
+      "title": "SAGE: A Service Agent Graph-guided Evaluation Benchmark",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09815",
+      "title": "EE-MCP: Self-Evolving MCP-GUI Agents via Automated Environment Generation and Experience Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09813",
+      "title": "Controllable and Verifiable Tool-Use Data Synthesis for Agentic Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07776",
+      "title": "Structured Distillation of Web Agent Capabilities Enables Generalization",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.08423",
+      "title": "Synthetic Data for any Differentiable Target",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07892",
+      "title": "Data Selection for Multi-turn Dialogue Instruction Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.08243",
+      "title": "Self-Debias: Self-correcting for Debiasing Large Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07941",
+      "title": "Large Language Model Post-Training: A Unified View of Off-Policy and On-Policy Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07017",
+      "title": "A-MBER: Affective Memory Benchmark for Emotion Recognition",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07655",
+      "title": "Guardian-as-an-Advisor: Advancing Next-Generation Guardian Models for Trustworthy LLMs",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.05547",
+      "title": "COSMO-Agent: Tool-Augmented Agent for Closed-loop Optimization,Simulation,and Modeling Orchestration",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06048",
+      "title": "Large Language Model Assisted Discovery of Optimal Dopants for Enhanced Thermoelectric Performance in CoSb$_3$ Based Skutterudites",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04202",
+      "title": "ClawArena: Benchmarking AI Agents in Evolving Information Environments",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03677",
+      "title": "Unlocking Prompt Infilling Capability for Diffusion Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03873",
+      "title": "SODA: Semi On-Policy Black-Box Distillation for Large Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.03110",
+      "title": "Multi-Aspect Knowledge Distillation for Language Model with Low-rank Factorization",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02819",
+      "title": "Student-in-the-Loop Chain-of-Thought Distillation via Generation-Time Selection",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.01951",
+      "title": "Learn by Surprise, Commit by Proof",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02323",
+      "title": "Beyond Referring Expressions: Scenario Comprehension Visual Grounding",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.01905",
+      "title": "From Component Manipulation to System Compromise: Understanding and Detecting Malicious MCP Servers",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.01193",
+      "title": "Embarrassingly Simple Self-Distillation Improves Code Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.00536",
+      "title": "Optimsyn: Influence-Guided Rubrics Optimization for Synthetic Data Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.29656",
+      "title": "6GAgentGym: Tool Use, Data Synthesis, and Agentic Learning for Network Management",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.29953",
+      "title": "Structured Intent as a Protocol-Like Communication Layer: Cross-Model Robustness, Framework Comparison, and the Weak-Model Compensation Effect",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.29791",
+      "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.00223",
+      "title": "Diversity-Aware Reverse Kullback-Leibler Divergence for Large Language Model Distillation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.28053",
+      "title": "Reducing Oracle Feedback with Vision-Language Embeddings for Preference-Based RL",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.27355",
+      "title": "LLM Readiness Harness: Evaluation, Observability, and CI Gates for LLM/RAG Applications",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.25720",
+      "title": "R-C2: Cycle-Consistent Reinforcement Learning Improves Multimodal Reasoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.25813",
+      "title": "MAGNET: Autonomous Expert Model Generation via Decentralized Autoresearch and BitNet Training",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.23822",
+      "title": "How Vulnerable Are Edge LLMs?",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.16382",
+      "title": "LiFT: Does Instruction Fine-Tuning Improve In-Context Learning for Longitudinal Modelling by Large Language Models?",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.22056",
+      "title": "Dual-Space Knowledge Distillation with Key-Query Matching for Large Language Models with Vocabulary Mismatch",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.22352",
+      "title": "WIST: Web-Grounded Iterative Self-Play Tree for Domain-Targeted Reasoning Improvement",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.21357",
+      "title": "AgentHER: Hindsight Experience Replay for LLM Agent Trajectory Relabeling",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20732",
+      "title": "MzansiText and MzansiLM: An Open Corpus and Decoder-Only Language Model for South African Languages",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.20807",
+      "title": "BenchBench: Benchmarking Automated Benchmark Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18507",
+      "title": "Expert Personas Improve LLM Alignment but Damage Accuracy: Bootstrapping Intent-Based Persona Routing with PRISM",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18637",
+      "title": "MOSAIC: Multi-Objective Slice-Aware Iterative Curation for Alignment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.19482",
+      "title": "Instruction-Free Tuning of Large Vision Language Models for Medical Instruction Following",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18788",
+      "title": "Mi:dm K 2.5 Pro",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18189",
+      "title": "TeachingCoach: A Fine-Tuned Scaffolding Chatbot for Instructional Guidance to Instructors",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.18325",
+      "title": "Learning to Reason with Curriculum I: Provable Benefits of Autocurriculum",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.16848",
+      "title": "Mediocrity is the key for LLM as a Judge Anchor Selection",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.17024",
+      "title": "HopChain: Multi-Hop Data Synthesis for Generalizable Vision-Language Reasoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.14997",
+      "title": "OrgForge: A Multi-Agent Simulation Framework for Verifiable Synthetic Corporate Corpora",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.22294",
+      "title": "Efficient Embedding-based Synthetic Data Generation for Complex Reasoning Tasks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.13790",
+      "title": "Greedy Information Projection for LLM Data Selection",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.13853",
+      "title": "APEX-Searcher: Augmenting LLMs'Search Capabilities through Agentic Planning and Execution",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22722",
+      "title": "Aligning Dense Retrievers with LLM Utility via DistillationAligning Dense Retrievers with LLM Utility via Distillation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.21326",
+      "title": "MiMIC: Mitigating Visual Modality Collapse in Universal Multimodal Retrieval While Avoiding Semantic Misalignment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.21511",
+      "title": "From Tokens to Concepts: Leveraging SAE for SPLADE",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.21889",
+      "title": "TingIS: Real-time Risk Event Discovery from Noisy Customer Incidents at Enterprise Scale",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20749",
+      "title": "Where and What: Reasoning Dynamic and Implicit Preferences in Situated Conversational Recommendation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20932",
+      "title": "Adaptive Defense Orchestration for RAG: A Sentinel-Strategist Architecture against Multi-Vector Attacks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19047",
+      "title": "RARE: Redundancy-Aware Retrieval Evaluation Framework for High-Similarity Corpora",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19899",
+      "title": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17866",
+      "title": "Latent Abstraction for Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17906",
+      "title": "Bayesian Active Learning with Gaussian Processes Guided by LLM Relevance Scoring for Dense Passage Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17337",
+      "title": "AutoSearch: Adaptive Search Depth for Efficient Agentic RAG via Reinforcement Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17257",
+      "title": "REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.15802",
+      "title": "CHOP: Chunkwise Context-Preserving Framework for RAG on Multi Documents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.15827",
+      "title": "UsefulBench: Towards Decision-Useful Information as a Target for Information Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14572",
+      "title": "Don't Retrieve, Navigate: Distilling Enterprise Knowledge into Navigable Agent Skills for QA and RAG",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.15484",
+      "title": "vstash: Local-First Hybrid Retrieval with Adaptive Fusion for LLM Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.13721",
+      "title": "FRAGATA: Semantic Retrieval of HPC Support Tickets via Hybrid RAG over 20 Years of Request Tracker History",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.13728",
+      "title": "Hybrid Retrieval for COVID-19 Literature: Comparing Rank Fusion and Projection Fusion with Diversity Reranking",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14029",
+      "title": "POINTS-Seeker: Towards Training a Multimodal Agentic Search Model from Scratch",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14116",
+      "title": "TREX: Automating LLM Fine-tuning via Agent-Driven Tree-based Exploration",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14054",
+      "title": "$\\pi$-Play: Multi-Agent Self-Play via Privileged Self-Distillation without External Data",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14403",
+      "title": "A Unified Model and Document Representation for On-Device Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12231",
+      "title": "Thought-Retriever: Don't Just Retrieve Raw Data, Retrieve Thoughts for Memory-Augmented Agentic Systems",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12185",
+      "title": "Knowledge Is Not Static: Order-Aware Hypergraph RAG for Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14222",
+      "title": "Adaptive Query Routing: A Tier-Based Framework for Hybrid Retrieval Across Financial, Legal, and Medical Documents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.14227",
+      "title": "FRESCO: Benchmarking and Optimizing Re-rankers for Evolving Semantic Conflict in Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11419",
+      "title": "Beyond RAG for Cyber Threat Intelligence: A Systematic Evaluation of Graph-Based and Agentic Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10874",
+      "title": "AOP-Smart: A RAG-Enhanced Large Language Model Framework for Adverse Outcome Pathway Analysis",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11563",
+      "title": "Synthius-Mem: Brain-Inspired Hallucination-Resistant Persona Memory Achieving 94.4% Memory Accuracy and 99.6% Adversarial Robustness on LoCoMo",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.12054",
+      "title": "REGREACT: Self-Correcting Multi-Agent Pipelines for Structured Regulatory Information Extraction",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17843",
+      "title": "Learning from AVA: Early Lessons from a Curated and Trustworthy Generative AI for Policy and Development Research",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.10516",
+      "title": "Structure-Grounded Knowledge Retrieval via Code Dependencies for Multi-Step Data Reasoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.09541",
+      "title": "Trans-RAG: Query-Centric Vector Transformation for Secure Cross-Organizational Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.08920",
+      "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07809",
+      "title": "PolicyLong: Towards On-Policy Context Extension",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.08401",
+      "title": "Verify Before You Commit: Towards Faithful Reasoning in LLM Agents via Self-Auditing",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.08519",
+      "title": "Cram Less to Fit More: Training Data Pruning Improves Memorization of Facts",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06647",
+      "title": "Feedback Adaptation for Retrieval-Augmented Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06684",
+      "title": "GraphWalker: Graph-Guided In-Context Learning for Clinical Reasoning on Electronic Health Records",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07201",
+      "title": "BRIDGE: Multimodal-to-Text Retrieval via Reinforcement-Learned Query Alignment",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07220",
+      "title": "HIVE: Query, Hypothesize, Verify An LLM Framework for Multimodal Reasoning-Intensive Retrieval",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.07079",
+      "title": "MARVEL: Multimodal Adaptive Reasoning-intensiVe Expand-rerank and retrievaL",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.06997",
+      "title": "ChunQiuTR: Time-Keyed Temporal Retrieval in Classical Chinese Annals",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.20933",
+      "title": "IRIS: Interpolative R\\'enyi Iterative Self-play for Large Language Model Fine-Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.27057",
+      "title": "Debiasing Large Language Models toward Social Factors in Online Behavior Analytics through Prompt Knowledge Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.22586",
+      "title": "A Foundation Model for Instruction-Conditioned In-Context Time Series Tasks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.12932",
+      "title": "DS2-Instruct: Domain-Specific Data Synthesis for Large Language Models Instruction Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.07372",
+      "title": "Domain-Specific Quality Estimation for Machine Translation in Low-Resource Scenarios",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.16704",
+      "title": "Reinforced Fast Weights with Next-Sequence Prediction",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.02239",
+      "title": "Engineering Reasoning and Instruction (ERI) Benchmark: A Large Taxonomy-driven Dataset for Foundation Models and Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.13033",
+      "title": "Buy versus Build an LLM: A Decision Framework for Governments",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.11215",
+      "title": "Charting Empirical Laws for LLM Fine-Tuning in Scientific Multi-Discipline Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.11318",
+      "title": "The Consensus Trap: Dissecting Subjectivity and the\"Ground Truth\"Illusion in Data Annotation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.07218",
+      "title": "Collaborative and Efficient Fine-tuning: Leveraging Task Similarity",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.03298",
+      "title": "TATRA: Training-Free Instance-Adaptive Prompting Through Rephrasing and Aggregation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.03103",
+      "title": "Task-Specificity Score: Measuring How Much Instructions Really Matter for Supervision",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.01519",
+      "title": "You Need an Encoder for Native Position-Independent Caching",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.01357",
+      "title": "Your Self-Play Algorithm is Secretly an Adversarial Imitator: Understanding LLM Self-Play through the Lens of Imitation Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.22146",
+      "title": "FineInstructions: Scaling Synthetic Instructions to Pre-Training Scale",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.22384",
+      "title": "Graph is a Substrate Across Data Modalities",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.18533",
+      "title": "From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.17921",
+      "title": "ShapLoRA: Allocation of Low-rank Adaption on Large Language Models via Shapley Value Inspired Importance Estimation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.13244",
+      "title": "Do Instruction-Tuned Models Always Perform Better Than Base Models? Evidence from Math and Domain-Shifted Benchmarks",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.09253",
+      "title": "RIFT: Repurposing Negative Samples via Reward-Informed Fine-Tuning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.07548",
+      "title": "Contextual Discrepancy-Aware Contrastive Learning for Robust Medical Time Series Diagnosis in Small-Sample Scenarios",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.07525",
+      "title": "Thinking Before Constraining: A Unified Decoding Framework for Large Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.04770",
+      "title": "SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.04448",
+      "title": "Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19342",
+      "title": "Are Large Language Models Economically Viable for Industry Deployment?",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18566",
+      "title": "Benchmarking System Dynamics AI Assistants: Cloud Versus Local LLMs on CLD Extraction and Discussion",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.17429",
+      "title": "Jupiter-N Technical Report",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11154",
+      "title": "Environmental Footprint of GenAI Research: Insights from the Moshi Foundation Model",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04745",
+      "title": "The Energy Cost of Execution-Idle in GPU Clusters",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.27420",
+      "title": "CarbonEdge: Carbon-Aware Deep Learning Inference Framework for Sustainable Edge Computing",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.23075",
+      "title": "Good for the Planet, Bad for Me? Intended and Unintended Consequences of AI Energy Consumption Disclosure",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.21419",
+      "title": "Is the future of AI green? What can innovation diffusion models say about generative AI's environmental impact?",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.23528",
+      "title": "The Compression Paradox in LLM Inference: Provider-Dependent Energy Effects of Prompt Compression",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.02705",
+      "title": "Small Bottle, Big Pipe: Quantifying and Addressing the Impact of Data Centers on Public Water Systems",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.02352",
+      "title": "An Initial Exploration of Contrastive Prompt Tuning to Generate Energy-Efficient Code",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.11699",
+      "title": "Finding Sense in Nonsense with Generated Contexts: Perspectives from Humans and Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.09113",
+      "title": "Benchmarking the Energy Savings with Speculative Decoding Strategies",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.03340",
+      "title": "MentalSeek-Dx: Towards Progressive Hypothetico-Deductive Reasoning for Real-world Psychiatric Diagnosis",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2602.20164",
+      "title": "Benchmarking Distilled Language Models: Performance and Efficiency in Resource-Constrained Settings",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.16225",
+      "title": "ES4R: Speech Encoding Based on Prepositive Affective Modeling for Empathetic Response Generation",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.10142",
+      "title": "Actors, Frames and Arguments: A Multi-Decade Computational Analysis of Climate Discourse in Financial News using Large Language Models",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2601.05713",
+      "title": "Visualising Information Flow in Word Embeddings with Diffusion Tensor Imaging",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.22085",
+      "title": "Memanto: Typed Semantic Memory with Information-Theoretic Retrieval for Long-Horizon Agents",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.19516",
+      "title": "From Experience to Skill: Multi-Agent Generative Engine Optimization via Reusable Strategy Learning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.18026",
+      "title": "RASP-Tuner: Retrieval-Augmented Soft Prompts for Context-Aware Black-Box Optimization in Non-Stationary Environments",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.15148",
+      "title": "IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.11407",
+      "title": "Retrieval as Generation: A Unified Framework with Self-Triggered Information Planning",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.29252",
+      "title": "Scaling the Long Video Understanding of Multimodal Large Language Models via Visual Memory Mechanism",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2604.04949",
+      "title": "Learning to Retrieve from Agent Trajectories",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.24579",
+      "title": "MARCH: Multi-Agent Reinforced Self-Check for LLM Hallucination",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.23554",
+      "title": "Mixture of Demonstrations for Textual Graph Understanding and Question Answering",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.10524",
+      "title": "AILS-NTUA at SemEval-2026 Task 8: Evaluating Multi-Turn RAG Conversations",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.07368",
+      "title": "Position: LLMs Must Use Functor-Based and RAG-Driven Bias Mitigation for Fairness",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2603.04614",
+      "title": "SGR3 Model: Scene Graph Retrieval-Reasoning Model in 3D",
+      "year": 2026,
+      "hop_depth": 1,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2208.09257",
+      "title": "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2112.09118",
+      "title": "Improving language models by retrieving from trillions of tokens",
+      "year": 2022,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2002.08909",
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain QA",
+      "year": 2021,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2002.10233",
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "year": 2020,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2212.10560",
+      "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2004.04906",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "year": 2020,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+      "year": 2019,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2104.08773",
+      "title": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of IR",
+      "year": 2021,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2204.05149",
+      "title": "ATLAS: Few-shot Learning with Retrieval Augmented Language Models",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2301.12652",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2302.07842",
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "title": "The FAISS Library for Efficient Similarity Search",
+      "year": 2020,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2310.01558",
+      "title": "A Survey of Retrieval-Augmented Generation for LLMs",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2312.10997",
+      "title": "RAFT: Adapting Language Model to Domain Specific RAG",
+      "year": 2024,
+      "hop_depth": 0,
+      "source_available": null
+    },
+    {
+      "arxiv_id": "2209.01975",
+      "title": "In-Context Retrieval-Augmented Language Modeling",
+      "year": 2023,
+      "hop_depth": 0,
+      "source_available": null
+    }
+  ],
+  "seed_arxiv_ids": [
+    "2312.16683",
+    "1706.03762",
+    "2005.14165"
+  ],
+  "total_papers": 415,
+  "internal_resolution_rate": null
+}

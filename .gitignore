@@ -12,3 +12,9 @@ PLAN.md
 Archive/
 scientific_literature_intelligence_spec_v1.md
 scientific_literature_intelligence_spec.md
+# Local downloads, generated full text, and model caches
+.DS_Store
+.serena/
+data/sources/
+data/chunks/
+data/*cache*.json

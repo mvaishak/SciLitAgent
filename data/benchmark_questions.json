@@ -1,0 +1,309 @@
+[
+  {
+    "query": "What are the two main technical difficulties in the model-centric retrieval framework for document retrieval?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The two main technical difficulties in the model-centric retrieval framework for document retrieval are: (1) how to represent docids so that the model can learn the semantics of documents and retrieve the correct docids more easily; and (2) how to train the model to capture the semantic knowledge of each docid and learn the mapping relations from queries to relevant docids.",
+    "num_hops": 2,
+    "id": "Q01"
+  },
+  {
+    "query": "How does the proposed Ultron model represent docids to enhance their semantic information?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The Ultron model represents docids using two types of identifiers: keyword-based identifiers, which utilize a sequence of keywords such as URLs and titles to ensure uniqueness and semantics, and semantic-based identifiers, which represent documents with latent semantic tokens derived from product quantization (PQ) technology. This approach enriches the semantic information of docids, making them more informative for the retrieval process.",
+    "num_hops": 2,
+    "id": "Q02"
+  },
+  {
+    "query": "What are the three stages of the training workflow designed to improve the model's performance on document retrieval?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The three stages of the training workflow are: (1) General Pre-training, which captures the document's semantic information by mapping passages and key terms to the corresponding docid; (2) Search-oriented Pre-training, which enhances the model's capability to map short query-like texts to corresponding docids by generating pseudo queries; and (3) Supervised Fine-tuning, which fine-tunes the model on supervised relevance data to learn robust associations between queries and relevant docids.",
+    "num_hops": 2,
+    "id": "Q03"
+  },
+  {
+    "query": "What types of identifiers are devised to enrich the semantic information of docids in the proposed model?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The proposed model devises two types of identifiers to enrich the semantic information of docids: Keyword-based identifiers, which use a sequence of keywords like URLs and titles, and Semantic-based identifiers, which represent a document with latent semantic tokens, such as the PQ code of a document.",
+    "num_hops": 2,
+    "id": "Q04"
+  },
+  {
+    "query": "How does the Ultron model differ from traditional index-retrieve frameworks in terms of document retrieval?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The Ultron model differs from traditional index-retrieve frameworks by unifying the indexing and retrieval stages into an end-to-end process, allowing for joint optimization of retrieval quality. Instead of relying on a pre-computed index, Ultron encodes document knowledge directly into the model and generates relevant document identifiers (docids) based on queries, enhancing semantic representation and retrieval efficiency.",
+    "num_hops": 2,
+    "id": "Q05"
+  },
+  {
+    "query": "What are the two main challenges addressed by the proposed model-based indexer for document retrieval?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The two main challenges addressed by the proposed model-based indexer for document retrieval are how to represent docids to facilitate the model's learning of document semantics and how to train the model to capture the semantic knowledge of each docid and the mapping relations from queries to relevant docids.",
+    "num_hops": 2,
+    "id": "Q06"
+  },
+  {
+    "query": "How does the proposed Ultron model enhance the semantic representation of docids?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The Ultron model enhances the semantic representation of docids by introducing two types of identifiers: keyword-based identifiers, which use sequences of keywords like URLs and titles to ensure uniqueness and semantics, and semantic-based identifiers, which utilize latent semantic tokens derived from product quantization technology. This approach provides richer semantic attributes compared to existing methods, allowing the model to better learn the associations between queries and relevant docids.",
+    "num_hops": 2,
+    "id": "Q07"
+  },
+  {
+    "query": "What is the purpose of the three-stage training workflow in the context of the model-based indexer?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The three-stage training workflow aims to enrich the knowledge of docids stored in the model-based indexer by capturing the semantic information of documents and enhancing the model's ability to map queries to relevant docids. It includes general pre-training to capture document semantics, search-oriented pre-training to adapt the model for search tasks, and supervised fine-tuning to learn robust associations between queries and docids.",
+    "num_hops": 2,
+    "id": "Q08"
+  },
+  {
+    "query": "What types of identifiers are devised to improve the semantic information of docids in the proposed approach?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The proposed approach devises two types of identifiers to improve the semantic information of docids: Keyword-based identifiers, which use a sequence of keywords such as URLs and titles, and Semantic-based identifiers, which represent a document with latent semantic tokens, specifically utilizing the PQ code of a document.",
+    "num_hops": 2,
+    "id": "Q09"
+  },
+  {
+    "query": "How does contrastive learning improve the performance of unsupervised dense retrievers compared to traditional methods like BM25?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "Contrastive learning enhances the performance of unsupervised dense retrievers by enabling them to learn representations that go beyond lexical similarities, allowing for better retrieval of relevant documents. This approach has shown competitive results with BM25 on various benchmarks, particularly in zero-shot and few-shot settings, and demonstrates strong performance in multilingual retrieval scenarios.",
+    "num_hops": 2,
+    "id": "Q10"
+  },
+  {
+    "query": "What is the significance of the BEIR benchmark in evaluating the performance of unsupervised retrieval models?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The BEIR benchmark is significant for evaluating unsupervised retrieval models as it provides a standardized set of datasets against which the performance of these models can be measured, particularly in terms of Recall@100. It allows for a comparative analysis of different retrieval approaches, demonstrating the effectiveness of unsupervised methods like contrastive learning in achieving competitive results against traditional methods like BM25 across various retrieval settings.",
+    "num_hops": 2,
+    "id": "Q11"
+  },
+  {
+    "query": "In what way does the proposed approach facilitate cross-lingual retrieval between different scripts?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The proposed approach facilitates cross-lingual retrieval between different scripts by training a multilingual dense retriever using contrastive learning, which allows it to perform well even with scarce training data. This enables the model to retrieve English documents from Arabic queries, overcoming the limitations of traditional term matching methods that rely on lexical similarities.",
+    "num_hops": 2,
+    "id": "Q12"
+  },
+  {
+    "query": "What advantages does the proposed model offer in few-shot settings compared to transferring models from large datasets?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The proposed model demonstrates better performance in few-shot settings compared to transferring models from large datasets like MSMARCO. It achieves competitive results on the BEIR benchmark, indicating that it can effectively leverage a small number of training examples to improve retrieval outcomes.",
+    "num_hops": 2,
+    "id": "Q13"
+  },
+  {
+    "query": "What challenges do dense retrievers face when applied to new applications with no training data?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "Dense retrievers struggle to transfer effectively to new applications with no training data, often being outperformed by unsupervised term-frequency methods like BM25. This limitation arises because dense retrievers typically require large annotated datasets for training, which are often unavailable in new domains or languages.",
+    "num_hops": 2,
+    "id": "Q14"
+  },
+  {
+    "query": "How does contrastive learning improve the performance of unsupervised dense retrievers compared to classical methods like BM25?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "Contrastive learning enhances the performance of unsupervised dense retrievers by enabling them to learn representations that go beyond lexical similarities, allowing for better retrieval results. In experiments, models trained with contrastive learning achieved competitive Recall@100 results compared to BM25 on the BEIR benchmark, and they also benefited from few training examples, outperforming models transferred from larger datasets. Additionally, contrastive learning facilitated strong performance in multilingual retrieval settings, demonstrating its effectiveness in scenarios with limited training data.",
+    "num_hops": 2,
+    "id": "Q15"
+  },
+  {
+    "query": "In what ways does the proposed model demonstrate strong cross-lingual transfer capabilities?",
+    "ground_truth_citations": [
+      "2112.09118",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The proposed model exhibits strong cross-lingual transfer capabilities by performing well in multilingual retrieval tasks, even when training data is scarce for languages other than English. It shows effective retrieval of English documents from Arabic queries, demonstrating its ability to handle different scripts and languages without relying on term matching methods.",
+    "num_hops": 2,
+    "id": "Q16"
+  },
+  {
+    "query": "What is the main limitation of human-written instruction data mentioned in the text?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773"
+    ],
+    "ground_truth_answer_summary": "The main limitation of human-written instruction data is that it is often limited in quantity, diversity, and creativity, which hinders the generality of the tuned model.",
+    "num_hops": 2,
+    "id": "Q17"
+  },
+  {
+    "query": "How does the proposed framework improve instruction-following capabilities of pretrained language models?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773"
+    ],
+    "ground_truth_answer_summary": "The proposed framework improves instruction-following capabilities by bootstrapping off the language model's own generations to create a diverse set of instructions and input-output samples. It employs an iterative process that starts with a small seed set of manually-written tasks, generates new instructions, and filters out low-quality or redundant data, ultimately leading to a large synthetic dataset that enhances the model's ability to follow instructions with minimal human input.",
+    "num_hops": 2,
+    "id": "Q18"
+  },
+  {
+    "query": "What is the size of the seed set of manually-written tasks used in the iterative bootstrapping algorithm?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773"
+    ],
+    "ground_truth_answer_summary": "The size of the seed set of manually-written tasks used in the iterative bootstrapping algorithm is 175.",
+    "num_hops": 2,
+    "id": "Q19"
+  },
+  {
+    "query": "What performance improvement does the proposed method achieve over the original model in absolute terms?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773"
+    ],
+    "ground_truth_answer_summary": "The proposed method achieves a 33 absolute improvement over the original model.",
+    "num_hops": 2,
+    "id": "Q20"
+  },
+  {
+    "query": "How do dense representations compare to traditional sparse vector space models in open-domain question answering?",
+    "ground_truth_citations": [
+      "2004.04906",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "Dense representations significantly outperform traditional sparse vector space models, such as TF-IDF or BM25, in open-domain question answering. The dense retriever demonstrated a 9-19 absolute improvement in top-20 passage retrieval accuracy, contributing to new state-of-the-art results in multiple QA benchmarks.",
+    "num_hops": 2,
+    "id": "Q21"
+  },
+  {
+    "query": "What framework is used to learn embeddings from questions and passages in the proposed retrieval method?",
+    "ground_truth_citations": [
+      "2004.04906",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The proposed retrieval method uses a simple dual-encoder framework to learn embeddings from questions and passages.",
+    "num_hops": 2,
+    "id": "Q22"
+  },
+  {
+    "query": "What improvement in top-20 passage retrieval accuracy does the dense retriever achieve over the Lucene-BM25 system?",
+    "ground_truth_citations": [
+      "2004.04906",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The dense retriever achieves an improvement of 9-19 absolute in top-20 passage retrieval accuracy over the Lucene-BM25 system.",
+    "num_hops": 2,
+    "id": "Q23"
+  },
+  {
+    "query": "How does the proposed framework for language model pre-training improve the interpretability and modularity of knowledge retrieval?",
+    "ground_truth_citations": [
+      "2002.08909",
+      "2112.09118",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The proposed framework improves interpretability and modularity by incorporating a learned textual knowledge retriever that explicitly exposes the role of world knowledge during inference. Instead of storing knowledge implicitly in the model's parameters, the retriever allows the model to decide what knowledge to retrieve and use, making the retrieval process more transparent and adaptable to various tasks.",
+    "num_hops": 3,
+    "id": "Q24"
+  },
+  {
+    "query": "What are the key benefits of using a learned textual knowledge retriever in comparison to non-learned retrievers for language model pre-training?",
+    "ground_truth_citations": [
+      "2002.08909",
+      "2112.09118",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The key benefits of using a learned textual knowledge retriever include improved interpretability and modularity, as it explicitly exposes the role of world knowledge during inference. Additionally, it allows for better performance on downstream tasks by enabling the model to retrieve relevant information from a large corpus, rather than relying on fixed, non-learned retrieval methods. This approach also enhances the model's ability to generalize and adapt to various tasks by using text rather than labeled examples.",
+    "num_hops": 3,
+    "id": "Q25"
+  },
+  {
+    "query": "What are the two main technical difficulties associated with the model-centric retrieval framework for document retrieval?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The two main technical difficulties associated with the model-centric retrieval framework for document retrieval are: (1) how to represent docids so that the model can learn the semantics of documents and retrieve the correct docids more easily; and (2) how to train the model to capture the semantic knowledge of each docid and learn the mapping relations from queries to relevant docids.",
+    "num_hops": 3,
+    "id": "Q26"
+  },
+  {
+    "query": "How does the proposed three-stage training workflow aim to address the issue of limited supervised data in document retrieval?",
+    "ground_truth_citations": [
+      "2208.09257",
+      "2002.08909",
+      "2004.04906"
+    ],
+    "ground_truth_answer_summary": "The proposed three-stage training workflow addresses the issue of limited supervised data by incorporating two pre-training stages before the supervised fine-tuning. The General Pre-training stage captures the semantic information of documents by mapping passages and key terms to docids, while the Search-oriented Pre-training stage generates pseudo queries to enhance the model's ability to map short query-like texts to relevant docids, thereby enriching the knowledge stored in the model-based indexer.",
+    "num_hops": 3,
+    "id": "Q27"
+  },
+  {
+    "query": "What are the two key components driving the development of models that can follow natural language instructions?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The two key components driving the development of models that can follow natural language instructions are large pretrained language models and human-written instruction data.",
+    "num_hops": 3,
+    "id": "Q28"
+  },
+  {
+    "query": "How does the proposed framework improve the instruction-following capabilities of pretrained language models?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The proposed framework improves the instruction-following capabilities of pretrained language models by bootstrapping off the model's own generations to create a diverse set of instructions and input-output pairs. It employs an iterative process that starts with a small seed set of manually-written tasks, generates new instructions, filters out low-quality data, and finetunes the model with the resulting high-quality synthetic dataset, significantly enhancing its performance on instruction-following tasks.",
+    "num_hops": 3,
+    "id": "Q29"
+  },
+  {
+    "query": "What is the outcome of applying the iterative bootstrapping algorithm on the vanilla language model in terms of the number of generated instructions?",
+    "ground_truth_citations": [
+      "2212.10560",
+      "2104.08773",
+      "2002.08909"
+    ],
+    "ground_truth_answer_summary": "The iterative bootstrapping algorithm applied to the vanilla language model resulted in the generation of about 52,000 instructions, paired with approximately 82,000 instance inputs and target outputs.",
+    "num_hops": 3,
+    "id": "Q30"
+  }
+]

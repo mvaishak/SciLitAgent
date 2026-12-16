@@ -13,6 +13,7 @@ from qdrant_client.models import (
     FieldCondition,
     Filter,
     MatchAny,
+    MatchValue,
     PointStruct,
     VectorParams,
 )
@@ -134,6 +135,7 @@ class VectorStore:
         query: str,
         top_k: int = 20,
         chunk_type_filter: list[str] | None = None,
+        arxiv_id_filter: str | None = None,
     ) -> list[ScoredChunk]:
         """Search for chunks similar to the query.
 
@@ -141,22 +143,23 @@ class VectorStore:
             query: The search query text.
             top_k: Number of results to return.
             chunk_type_filter: If provided, only return chunks of these types.
+            arxiv_id_filter: If provided, restrict results to this single paper.
 
         Returns:
             List of ScoredChunk objects ordered by similarity.
         """
         query_embedding = self._embed_texts([query])[0]
 
-        search_filter = None
+        must_conditions = []
         if chunk_type_filter:
-            search_filter = Filter(
-                must=[
-                    FieldCondition(
-                        key="chunk_type",
-                        match=MatchAny(any=chunk_type_filter),
-                    ),
-                ],
+            must_conditions.append(
+                FieldCondition(key="chunk_type", match=MatchAny(any=chunk_type_filter))
             )
+        if arxiv_id_filter:
+            must_conditions.append(
+                FieldCondition(key="arxiv_id", match=MatchValue(value=arxiv_id_filter))
+            )
+        search_filter = Filter(must=must_conditions) if must_conditions else None
 
         results = self._client.query_points(
             collection_name=_COLLECTION_NAME,
